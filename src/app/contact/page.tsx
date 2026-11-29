@@ -88,9 +88,9 @@ export default function ContactPage() {
                 <li className="flex gap-4">
                   <MapPin className="h-5 w-5 shrink-0 text-champagne-dark" aria-hidden strokeWidth={1.5} />
                   <div>
-                    <p className="font-semibold text-ink-900">Zone de service</p>
+                    <p className="font-semibold text-ink-900">Zone ADS</p>
                     <p className="text-ink-800/75">
-                      Chatou (78400) · {siteConfig.serviceArea}
+                      Chatou, Croissy-sur-Seine, Montesson
                     </p>
                   </div>
                 </li>

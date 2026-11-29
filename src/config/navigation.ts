@@ -19,7 +19,7 @@ export const footerNav: { title: string; items: NavItem[] }[] = [
     title: 'Services',
     items: [
       { label: 'Transferts aéroports', href: '/services/transfert-aeroport' },
-      { label: 'Transport médical (CPAM)', href: '/services/transport-medical' },
+      { label: 'Transferts gares', href: '/services/transferts-gares' },
       { label: 'Taxi professionnel', href: '/services/taxi-professionnel' },
       { label: 'Trajets privés', href: '/services/trajets-prives' },
       { label: 'Mise à disposition', href: '/services/mise-a-disposition' },

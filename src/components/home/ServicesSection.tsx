@@ -26,8 +26,8 @@ export function ServicesSection() {
                 Un taxi adapté à chaque trajet
               </h2>
               <p className="mt-4 max-w-sm text-sm leading-relaxed text-mist">
-                Du transfert aéroport au transport médical conventionné, un service ponctuel et
-                soigné, à bord d’un véhicule 100 % électrique.
+                Du transfert aéroport au transfert gare, un service ponctuel et soigné, à bord d’un
+                véhicule 100 % électrique.
               </p>
               <Button href="/services" variant="outline" size="sm" className="mt-7">
                 Tous nos services

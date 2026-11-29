@@ -14,7 +14,7 @@ import { buildMetadata, breadcrumbSchema } from '@/lib/seo';
 export const metadata: Metadata = buildMetadata({
   title: 'Blog : conseils et actualités',
   description:
-    'Conseils pratiques pour vos trajets en taxi à Chatou : transferts aéroports, déplacements professionnels, transport médical, préparation de vos déplacements.',
+    'Conseils pratiques pour vos trajets en taxi à Chatou : transferts aéroports, transferts gares, déplacements professionnels, préparation de vos déplacements.',
   path: '/blog',
 });
 

@@ -108,7 +108,10 @@ export default async function ZonePage({ params }: Params) {
       <ClientsSection />
 
       {/* Réserver un taxi à {ville} */}
-      <BookingSection city={location.bookingCity ?? location.name} />
+      <BookingSection
+        city={location.bookingCity ?? location.name}
+        department={(location.postalCode ?? '78').slice(0, 2)}
+      />
 
       {/* Contexte + besoins */}
       <section className="bg-cream py-20 sm:py-24">

@@ -12,7 +12,6 @@ export const pricingYear = 2026;
 /** Chiffres clés mis en avant. */
 export const pricingHighlights = [
   { value: '3,00 €', label: 'Prise en charge' },
-  { value: 'dès 1,00 €', label: 'Le kilomètre' },
   { value: '8,00 €', label: 'Minimum de course' },
 ] as const;
 

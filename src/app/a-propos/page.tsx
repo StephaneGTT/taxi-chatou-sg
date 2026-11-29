@@ -78,10 +78,9 @@ export default function AboutPage() {
                   ponctuel, confortable et attentionné, du particulier au professionnel.
                 </p>
                 <p>
-                  Taxi réglementé (titulaire d’une autorisation de stationnement) et{' '}
-                  <strong>conventionné par l’Assurance Maladie</strong>, il assure aussi bien vos
-                  transferts aéroports et déplacements professionnels que vos trajets de soins sur
-                  prescription médicale.
+                  Taxi réglementé (titulaire d’une autorisation de stationnement), il assure vos
+                  transferts aéroports, vos liaisons vers les gares, vos déplacements professionnels
+                  et vos trajets privés, au départ de Chatou et des communes voisines.
                 </p>
               </div>
             </Reveal>
@@ -90,8 +89,8 @@ export default function AboutPage() {
           <div className="prose-content mx-auto mt-16 max-w-prose">
             <h2>Notre approche</h2>
             <p>
-              Que ce soit pour un transfert aéroport, un déplacement professionnel, un trajet médical
-              ou une sortie privée, notre priorité est simple : un transport soigné, ponctuel et
+              Que ce soit pour un transfert aéroport, un déplacement professionnel, une liaison vers
+              une gare ou une sortie privée, notre priorité est simple : un transport soigné, ponctuel et
               discret. Nous privilégions une relation directe et un échange clair avant chaque
               trajet, afin que les modalités soient toujours comprises et confirmées : aucune
               réservation n’est validée automatiquement.
@@ -99,9 +98,9 @@ export default function AboutPage() {
 
             <h2>Zones desservies</h2>
             <p>
-              Notre service rayonne depuis Chatou (78400) sur {siteConfig.serviceArea} :
-              Croissy-sur-Seine, Le Vésinet, Montesson, Rueil-Malmaison, Carrières-sur-Seine,
-              Houilles et les communes voisines, vers Paris et les principaux aéroports.
+              Basés à Chatou, nous rayonnons sur Croissy-sur-Seine, Le Vésinet, Montesson,
+              Rueil-Malmaison et les communes voisines vers Paris, La Défense et les aéroports
+              franciliens, 24h/24 et 7j/7, sur réservation.
             </p>
           </div>
         </Container>

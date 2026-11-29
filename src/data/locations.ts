@@ -13,23 +13,23 @@ export const locations: Location[] = [
     h1: 'Taxi à Croissy-sur-Seine : gare RER A et aéroports',
     metaTitle: 'Taxi Croissy-sur-Seine | Gare RER A et Aéroports',
     metaDescription:
-      'Taxi à Croissy-sur-Seine 24h/24 et 7j/7 : gare RER A Chatou–Croissy, aéroports Orly et Roissy, trajets médicaux. Réservez en ligne ou par téléphone.',
+      'Taxi à Croissy-sur-Seine 24h/24 et 7j/7 : gare RER A Chatou–Croissy, aéroports Orly et Roissy, transferts gares. Réservez en ligne ou par téléphone.',
     postalCode: '78290',
     tagline: 'Votre taxi de proximité à Croissy-sur-Seine',
     context: [
       'Croissy-sur-Seine, commune résidentielle des bords de Seine, est la voisine immédiate de Chatou, avec laquelle elle partage la gare RER A Chatou–Croissy.',
-      'Entre le centre-ville, les quais et les quartiers pavillonnaires, les besoins de transport y sont nombreux : aéroports, rendez-vous médicaux, trajets professionnels et sorties.',
+      'Entre le centre-ville, les quais et les quartiers pavillonnaires, les besoins de transport y sont nombreux : aéroports, gares, trajets professionnels et sorties.',
     ],
     needs: [
       'Transferts aéroports au départ du centre ou des quartiers résidentiels.',
-      'Transport médical conventionné (CPAM) vers vos rendez-vous de soins.',
+      'Transferts vers les gares parisiennes (Saint-Lazare, Montparnasse, Gare de Lyon…).',
       'Déplacements professionnels vers Paris, La Défense et les gares.',
       'Compléments ou alternatives au RER A pour les trajets avec bagages.',
     ],
     destinations: [
       { label: 'Roissy CDG / Orly', detail: 'Transferts aéroports organisés.' },
       { label: 'La Défense', detail: 'Déplacements d’affaires.' },
-      { label: 'Hôpitaux et cliniques', detail: 'Trajets médicaux conventionnés.' },
+      { label: 'Gares parisiennes', detail: 'Saint-Lazare, Montparnasse, Gare de Lyon…' },
       { label: 'Chatou & communes voisines', detail: 'Liaisons locales.' },
     ],
     practical: [
@@ -44,9 +44,9 @@ export const locations: Location[] = [
           'Notre service est une solution de porte à porte, particulièrement utile avec des bagages, en soirée ou pour un trajet direct sans correspondance. Il fonctionne sur réservation.',
       },
       {
-        question: 'Assurez-vous les trajets médicaux depuis Croissy-sur-Seine ?',
+        question: 'Desservez-vous les gares parisiennes depuis Croissy-sur-Seine ?',
         answer:
-          'Oui. Nous assurons le transport médical conventionné (CPAM), sur prescription, vers vos consultations, examens et séjours hospitaliers, à l’adresse de votre choix.',
+          'Oui. Nous assurons les liaisons vers les gares parisiennes (Saint-Lazare, Montparnasse, Gare de Lyon, du Nord, de l’Est) et la gare RER A Chatou–Croissy, de porte à porte, avec vos bagages.',
       },
     ],
   },
@@ -57,7 +57,7 @@ export const locations: Location[] = [
     h1: 'Taxi au Vésinet : gares RER A et transferts aéroports',
     metaTitle: 'Taxi Le Vésinet | Gare RER A, Orly et Roissy',
     metaDescription:
-      'Taxi au Vésinet 24h/24 et 7j/7 : gares RER A, Orly, Roissy CDG, transport médical. Réservez en ligne ou par téléphone, tarif annoncé avant le départ.',
+      'Taxi au Vésinet 24h/24 et 7j/7 : gares RER A, Orly, Roissy CDG, transferts gares. Réservez en ligne ou par téléphone, tarif annoncé avant le départ.',
     postalCode: '78110',
     tagline: 'Votre taxi de proximité au Vésinet',
     context: [
@@ -66,14 +66,14 @@ export const locations: Location[] = [
     ],
     needs: [
       'Transferts aéroports au départ du Vésinet.',
-      'Transport médical conventionné (CPAM) vers vos rendez-vous de soins.',
+      'Transferts vers les gares parisiennes (Saint-Lazare, Montparnasse, Gare de Lyon…).',
       'Déplacements professionnels vers Paris et La Défense.',
       'Trajets privés pour sorties et événements.',
     ],
     destinations: [
       { label: 'Roissy CDG / Orly', detail: 'Transferts aéroports.' },
       { label: 'La Défense', detail: 'Trajets d’affaires.' },
-      { label: 'Hôpitaux et cliniques', detail: 'Trajets médicaux conventionnés.' },
+      { label: 'Gares parisiennes', detail: 'Saint-Lazare, Montparnasse, Gare de Lyon…' },
       { label: 'Chatou & communes voisines', detail: 'Liaisons locales.' },
     ],
     practical: [
@@ -96,7 +96,7 @@ export const locations: Location[] = [
     h1: 'Taxi à Montesson : prise en charge à domicile, 24h/24 et 7j/7',
     metaTitle: 'Taxi Montesson | Départ à Domicile, Aéroports',
     metaDescription:
-      'Taxi à Montesson 24h/24 et 7j/7 : départ à domicile, aéroports, transport médical conventionné. Réservez en ligne ou par téléphone, réponse rapide.',
+      'Taxi à Montesson 24h/24 et 7j/7 : départ à domicile, aéroports, transferts gares. Réservez en ligne ou par téléphone, réponse rapide.',
     postalCode: '78360',
     tagline: 'Votre taxi de proximité à Montesson',
     context: [
@@ -105,14 +105,14 @@ export const locations: Location[] = [
     ],
     needs: [
       'Transferts aéroports au départ de Montesson.',
-      'Transport médical conventionné (CPAM) vers vos rendez-vous de soins.',
+      'Transferts vers les gares parisiennes (Saint-Lazare, Montparnasse, Gare de Lyon…).',
       'Déplacements professionnels vers Paris, La Défense et les gares.',
       'Trajets privés et liaisons locales.',
     ],
     destinations: [
       { label: 'Roissy CDG / Orly', detail: 'Transferts aéroports organisés.' },
       { label: 'La Défense', detail: 'Déplacements d’affaires.' },
-      { label: 'Hôpitaux et cliniques', detail: 'Trajets médicaux conventionnés.' },
+      { label: 'Gares parisiennes', detail: 'Saint-Lazare, Montparnasse, Gare de Lyon…' },
       { label: 'Chatou & Sartrouville', detail: 'Liaisons locales.' },
     ],
     practical: [
@@ -135,23 +135,23 @@ export const locations: Location[] = [
     h1: 'Taxi à Rueil-Malmaison : RER A, La Défense et aéroports',
     metaTitle: 'Taxi Rueil-Malmaison | RER A, La Défense, Aéroports',
     metaDescription:
-      'Taxi à Rueil-Malmaison 24h/24 et 7j/7 : RER A, La Défense, aéroports Orly et Roissy, transport médical. Réservez en ligne ou par téléphone.',
+      'Taxi à Rueil-Malmaison 24h/24 et 7j/7 : RER A, La Défense, aéroports Orly et Roissy, transferts gares. Réservez en ligne ou par téléphone.',
     postalCode: '92500',
     tagline: 'Votre taxi de proximité à Rueil-Malmaison',
     context: [
       'Rueil-Malmaison, grande ville des Hauts-de-Seine aux portes de l’Ouest parisien, est voisine de Chatou et desservie par le RER A, à quelques minutes de La Défense.',
-      'Entre pôles d’affaires, quartiers résidentiels et sites comme le château de Malmaison, les besoins de transport y sont variés, du déplacement professionnel au trajet médical.',
+      'Entre pôles d’affaires, quartiers résidentiels et sites comme le château de Malmaison, les besoins de transport y sont variés, du déplacement professionnel au transfert vers une gare.',
     ],
     needs: [
       'Déplacements professionnels vers La Défense et Paris.',
       'Transferts aéroports au départ de Rueil-Malmaison.',
-      'Transport médical conventionné (CPAM) vers vos rendez-vous de soins.',
+      'Transferts vers les gares parisiennes (Saint-Lazare, Montparnasse, Gare de Lyon…).',
       'Trajets privés, sorties et liaisons locales.',
     ],
     destinations: [
       { label: 'La Défense', detail: 'Déplacements d’affaires, à quelques minutes.' },
       { label: 'Roissy CDG / Orly', detail: 'Transferts aéroports organisés.' },
-      { label: 'Hôpitaux et cliniques', detail: 'Trajets médicaux conventionnés.' },
+      { label: 'Gares parisiennes', detail: 'Saint-Lazare, Montparnasse, Gare de Lyon…' },
       { label: 'Chatou & Paris Ouest', detail: 'Liaisons locales et professionnelles.' },
     ],
     practical: [
@@ -166,9 +166,9 @@ export const locations: Location[] = [
           'Oui. Rueil-Malmaison est à quelques minutes de La Défense : nous organisons vos déplacements professionnels de porte à porte, ponctuels, sur réservation.',
       },
       {
-        question: 'Proposez-vous le transport médical conventionné ?',
+        question: 'Desservez-vous les gares parisiennes depuis Rueil-Malmaison ?',
         answer:
-          'Oui. Sur prescription médicale, nous assurons le transport assis conventionné (CPAM) vers vos consultations, examens, dialyses ou séjours hospitaliers.',
+          'Oui. Nous assurons les liaisons vers les gares parisiennes (Saint-Lazare, Montparnasse, Gare de Lyon, du Nord, de l’Est) et la gare RER A, de porte à porte, avec vos bagages.',
       },
     ],
   },
@@ -179,7 +179,7 @@ export const locations: Location[] = [
     h1: 'Taxi à Carrières-sur-Seine : bords de Seine et aéroports',
     metaTitle: 'Taxi Carrières-sur-Seine | Gare, Aéroports 24h/24 et 7j/7',
     metaDescription:
-      'Taxi à Carrières-sur-Seine 24h/24 et 7j/7 : gare, aéroports Orly et Roissy, transport médical conventionné. Réservez en ligne ou par téléphone.',
+      'Taxi à Carrières-sur-Seine 24h/24 et 7j/7 : gare, aéroports Orly et Roissy, transferts gares. Réservez en ligne ou par téléphone.',
     postalCode: '78420',
     tagline: 'Votre taxi de proximité à Carrières-sur-Seine',
     context: [
@@ -189,14 +189,14 @@ export const locations: Location[] = [
     ],
     needs: [
       'Transferts aéroports au départ de Carrières-sur-Seine.',
-      'Transport médical conventionné (CPAM) vers vos rendez-vous de soins.',
+      'Transferts vers les gares parisiennes (Saint-Lazare, Montparnasse, Gare de Lyon…).',
       'Déplacements professionnels vers Paris et La Défense.',
       'Liaisons vers les gares et les communes voisines.',
     ],
     destinations: [
       { label: 'Roissy CDG / Orly', detail: 'Transferts aéroports.' },
       { label: 'La Défense', detail: 'Déplacements d’affaires.' },
-      { label: 'Hôpitaux et cliniques', detail: 'Trajets médicaux conventionnés.' },
+      { label: 'Gares parisiennes', detail: 'Saint-Lazare, Montparnasse, Gare de Lyon…' },
       { label: 'Chatou & Houilles', detail: 'Liaisons locales.' },
     ],
     practical: [
@@ -229,24 +229,24 @@ export const locations: Location[] = [
     h1: 'Taxi à Houilles : gare, aéroports et rendez-vous',
     metaTitle: 'Taxi Houilles | Gare, Aéroports, Rendez-vous',
     metaDescription:
-      'Taxi à Houilles 24h/24 et 7j/7 : gare Houilles–Carrières, aéroports, transport médical conventionné. Réservez en ligne ou par téléphone.',
+      'Taxi à Houilles 24h/24 et 7j/7 : gare Houilles–Carrières, aéroports, transferts gares. Réservez en ligne ou par téléphone.',
     postalCode: '78800',
     tagline: 'Votre taxi de proximité à Houilles',
     context: [
       'Houilles, commune animée de l’Ouest parisien proche de Chatou, est desservie par la gare Houilles–Carrières-sur-Seine (Transilien lignes J et L, RER A à proximité).',
-      'Son tissu résidentiel dense et ses commerces génèrent de nombreux besoins de transport, des transferts aéroports aux trajets médicaux.',
+      'Son tissu résidentiel dense et ses commerces génèrent de nombreux besoins de transport, des transferts aéroports aux liaisons vers les gares.',
       'En complément du train, le taxi apporte une réponse directe de porte à porte. En effet, il se révèle utile avec des bagages, en soirée ou pour un départ matinal vers un aéroport. De plus, il évite les correspondances et l’attente sur le quai.',
     ],
     needs: [
       'Transferts aéroports au départ de Houilles.',
-      'Transport médical conventionné (CPAM) vers vos rendez-vous de soins.',
+      'Transferts vers les gares parisiennes (Saint-Lazare, Montparnasse, Gare de Lyon…).',
       'Déplacements professionnels vers Paris et La Défense.',
       'Compléments à la gare pour les trajets avec bagages ou horaires décalés.',
     ],
     destinations: [
       { label: 'Roissy CDG / Orly', detail: 'Transferts aéroports organisés.' },
       { label: 'La Défense', detail: 'Déplacements d’affaires.' },
-      { label: 'Hôpitaux et cliniques', detail: 'Trajets médicaux conventionnés.' },
+      { label: 'Gares parisiennes', detail: 'Saint-Lazare, Montparnasse, Gare de Lyon…' },
       { label: 'Chatou & Sartrouville', detail: 'Liaisons locales.' },
     ],
     practical: [
@@ -266,9 +266,9 @@ export const locations: Location[] = [
           'Oui. Nous assurons les transferts depuis et vers la gare de Houilles–Carrières, ainsi que vers les gares parisiennes. Par ailleurs, nous vous déposons à l’adresse de votre choix, sans correspondance.',
       },
       {
-        question: 'Le transport médical conventionné est-il possible depuis Houilles ?',
+        question: 'Desservez-vous les gares parisiennes depuis Houilles ?',
         answer:
-          'Oui. Sur prescription médicale, nous assurons le transport assis conventionné (CPAM) vers vos consultations, examens ou séjours hospitaliers. De plus, le tiers payant s’applique selon votre situation.',
+          'Oui. Au départ de la gare Houilles–Carrières ou de votre adresse, nous assurons les liaisons vers les gares parisiennes (Saint-Lazare, Montparnasse, Gare de Lyon, du Nord, de l’Est), de porte à porte, avec vos bagages.',
       },
     ],
   },
@@ -279,24 +279,24 @@ export const locations: Location[] = [
     h1: 'Taxi au Pecq : gare RER A et transferts aéroports',
     metaTitle: 'Taxi Le Pecq | Gare RER A, Orly et Roissy',
     metaDescription:
-      'Taxi au Pecq (78) 24h/24 et 7j/7 : gare RER A Le Vésinet–Le Pecq, aéroports Orly et Roissy, transport médical conventionné. Réservez en ligne ou par téléphone.',
+      'Taxi au Pecq (78) 24h/24 et 7j/7 : gare RER A Le Vésinet–Le Pecq, aéroports Orly et Roissy, transferts gares. Réservez en ligne ou par téléphone.',
     postalCode: '78230',
     tagline: 'Votre taxi de proximité au Pecq',
     context: [
       'Le Pecq, commune des bords de Seine au pied de Saint-Germain-en-Laye, est voisine du Vésinet et toute proche de Chatou.',
-      'Entre les quais, le centre et les quartiers résidentiels, les besoins de transport y sont nombreux : aéroports, rendez-vous médicaux, trajets professionnels et sorties.',
+      'Entre les quais, le centre et les quartiers résidentiels, les besoins de transport y sont nombreux : aéroports, gares, trajets professionnels et sorties.',
       'La commune partage la gare RER A Le Vésinet–Le Pecq. En complément du train, le taxi assure une liaison directe de porte à porte. Ainsi, vous voyagez sans correspondance, même tôt le matin ou avec des bagages.',
     ],
     needs: [
       'Transferts aéroports au départ du Pecq.',
-      'Transport médical conventionné (CPAM) vers vos rendez-vous de soins.',
+      'Transferts vers les gares parisiennes (Saint-Lazare, Montparnasse, Gare de Lyon…).',
       'Déplacements professionnels vers Paris et La Défense.',
       'Compléments au RER A pour les trajets avec bagages ou horaires décalés.',
     ],
     destinations: [
       { label: 'Roissy CDG / Orly', detail: 'Transferts aéroports organisés.' },
       { label: 'La Défense', detail: 'Déplacements d’affaires.' },
-      { label: 'Hôpitaux et cliniques', detail: 'Trajets médicaux conventionnés.' },
+      { label: 'Gares parisiennes', detail: 'Saint-Lazare, Montparnasse, Gare de Lyon…' },
       { label: 'Chatou & Le Vésinet', detail: 'Liaisons locales.' },
     ],
     practical: [
@@ -311,9 +311,9 @@ export const locations: Location[] = [
           'Oui. Nous assurons les transferts depuis et vers la gare Le Vésinet–Le Pecq (RER A), ainsi que vers les gares parisiennes. Par ailleurs, nous vous déposons à l’adresse de votre choix, sans correspondance.',
       },
       {
-        question: 'Assurez-vous les trajets médicaux depuis Le Pecq ?',
+        question: 'Desservez-vous les gares parisiennes depuis Le Pecq ?',
         answer:
-          'Oui. Sur prescription médicale, nous assurons le transport assis conventionné (CPAM) vers vos consultations, examens et séjours hospitaliers, à l’adresse de votre choix.',
+          'Oui. Depuis la gare Le Vésinet–Le Pecq ou votre adresse, nous assurons les liaisons vers les gares parisiennes (Saint-Lazare, Montparnasse, Gare de Lyon, du Nord, de l’Est), de porte à porte, avec vos bagages.',
       },
     ],
   },
@@ -324,24 +324,24 @@ export const locations: Location[] = [
     h1: 'Taxi à Nanterre : La Défense, gares et aéroports',
     metaTitle: 'Taxi Nanterre | La Défense, Gares, Aéroports',
     metaDescription:
-      'Taxi à Nanterre (92) 24h/24 et 7j/7 : La Défense, RER A, aéroports Orly et Roissy, transport médical conventionné. Réservez en ligne ou par téléphone.',
+      'Taxi à Nanterre (92) 24h/24 et 7j/7 : La Défense, RER A, aéroports Orly et Roissy, transferts gares. Réservez en ligne ou par téléphone.',
     postalCode: '92000',
     tagline: 'Votre taxi de proximité à Nanterre',
     context: [
       'Nanterre, préfecture des Hauts-de-Seine aux portes de La Défense, est voisine de Rueil-Malmaison et proche de Chatou.',
-      'Entre le quartier d’affaires, l’université et les zones résidentielles, les besoins de transport y sont variés : aéroports, déplacements professionnels, rendez-vous médicaux et trajets du quotidien.',
+      'Entre le quartier d’affaires, l’université et les zones résidentielles, les besoins de transport y sont variés : aéroports, déplacements professionnels, gares et trajets du quotidien.',
       'La ville est desservie par le RER A (Nanterre-Préfecture, Nanterre-Ville, Nanterre-Université) et le Transilien. En complément, le taxi offre une liaison directe de porte à porte, notamment avec des bagages ou aux horaires décalés.',
     ],
     needs: [
       'Déplacements professionnels vers La Défense et Paris.',
       'Transferts aéroports au départ de Nanterre.',
-      'Transport médical conventionné (CPAM) vers vos rendez-vous de soins.',
+      'Transferts vers les gares parisiennes (Saint-Lazare, Montparnasse, Gare de Lyon…).',
       'Liaisons vers les gares et les communes voisines.',
     ],
     destinations: [
       { label: 'La Défense', detail: 'Déplacements d’affaires de porte à porte.' },
       { label: 'Roissy CDG / Orly', detail: 'Transferts aéroports organisés.' },
-      { label: 'Hôpitaux et cliniques', detail: 'Trajets médicaux conventionnés.' },
+      { label: 'Gares parisiennes', detail: 'Saint-Lazare, Montparnasse, Gare de Lyon…' },
       { label: 'Chatou & Rueil-Malmaison', detail: 'Liaisons locales.' },
     ],
     practical: [
@@ -356,9 +356,9 @@ export const locations: Location[] = [
           'Oui. Nanterre est aux portes de La Défense : nous organisons vos déplacements professionnels de porte à porte, ponctuels, sur réservation. Par ailleurs, nous desservons Paris et les gares parisiennes.',
       },
       {
-        question: 'Proposez-vous le transport médical conventionné à Nanterre ?',
+        question: 'Desservez-vous les gares parisiennes depuis Nanterre ?',
         answer:
-          'Oui. Sur prescription médicale, nous assurons le transport assis conventionné (CPAM) vers vos consultations, examens, dialyses ou séjours hospitaliers, avec le tiers payant selon votre situation.',
+          'Oui. Nous assurons les liaisons vers les gares parisiennes (Saint-Lazare, Montparnasse, Gare de Lyon, du Nord, de l’Est) et la gare RER A, de porte à porte, avec vos bagages.',
       },
     ],
   },
@@ -370,14 +370,14 @@ export const locations: Location[] = [
     tagline: 'Un service de proximité dans tout l’Ouest parisien',
     bookingCity: 'Chatou',
     heroLede:
-      'Besoin d’un taxi dans l’Ouest parisien ? Basés à Chatou, nous rayonnons sur Croissy-sur-Seine, Le Vésinet, Montesson, Rueil-Malmaison et les communes voisines, et vers Paris, La Défense et les aéroports franciliens, 24h/24 et 7j/7, sur réservation.',
+      'Basés à Chatou, nous rayonnons sur Croissy-sur-Seine, Le Vésinet, Montesson, Rueil-Malmaison et les communes voisines vers Paris, La Défense et les aéroports franciliens, 24h/24 et 7j/7, sur réservation.',
     context: [
       'Basés à Chatou, nous assurons un service de taxi de proximité dans tout l’Ouest parisien : Croissy-sur-Seine, Le Vésinet, Montesson, Rueil-Malmaison, Carrières-sur-Seine, Houilles, Nanterre, Le Pecq et les communes voisines.',
       'Cette page régionale regroupe nos zones desservies. Retrouvez plus bas la liste des communes où nous assurons une prise en charge de porte à porte, ainsi que nos liaisons vers Paris, La Défense et les aéroports.',
     ],
     needs: [
       'Transferts vers tous les aéroports franciliens (Roissy, Orly, Le Bourget, Beauvais).',
-      'Transport médical conventionné (CPAM), sur prescription.',
+      'Transferts vers les gares parisiennes et les gares du secteur (RER A, Transilien).',
       'Déplacements professionnels vers Paris, La Défense et les pôles d’affaires.',
       'Trajets privés et liaisons entre communes et gares (RER A, Transilien).',
     ],

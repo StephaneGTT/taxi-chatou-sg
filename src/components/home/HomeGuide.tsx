@@ -1,5 +1,5 @@
 import type { ReactNode } from 'react';
-import { Phone, Check, Train, Plane, MapPin, Stethoscope, Euro, Award, Info } from 'lucide-react';
+import { Phone, Check, Train, Plane, MapPin, Euro, Award, Info } from 'lucide-react';
 import { Container } from '@/components/ui/Container';
 import { Reveal } from '@/components/ui/Reveal';
 import { Button } from '@/components/ui/Button';
@@ -125,7 +125,7 @@ export function HomeGuide() {
                 Taxi Chatou – Aéroport Roissy-Charles-de-Gaulle (CDG)
               </H3>
               <p className="mt-3 text-base leading-relaxed text-ink-800/75">
-                Depuis Chatou, Roissy-CDG se situe à environ 40 km. Comptez en moyenne 45 à 60 minutes
+                Depuis Chatou, Roissy-CDG se situe à environ 40 km. Comptez en moyenne 40 à 90 minutes
                 selon la circulation. Nous vous conseillons de prévoir une marge supplémentaire aux heures
                 de pointe (6h30–9h30 et 16h30–19h30). Nous vous déposons au terminal correspondant à votre
                 compagnie (T1, T2, T3), et assurons les prises en charge à l’arrivée, avec attente après
@@ -137,7 +137,7 @@ export function HomeGuide() {
                 Taxi Chatou – Aéroport d’Orly
               </H3>
               <p className="mt-3 text-base leading-relaxed text-ink-800/75">
-                Orly est à environ 35 à 40 km de Chatou, soit 45 à 60 minutes de trajet selon l’itinéraire
+                Orly est à environ 35 à 40 km de Chatou, soit 35 à 80 minutes de trajet selon l’itinéraire
                 et le trafic (A86, A6, périphérique). Départs matinaux ou retours de nuit : nous sommes
                 disponibles à toute heure, y compris pour les vols très tôt ou tard le soir (terminaux
                 Orly 1 à 4).
@@ -207,45 +207,43 @@ export function HomeGuide() {
             </article>
           </Reveal>
 
-          {/* 4. Conventionné */}
+          {/* 4. Transferts gares */}
           <Reveal>
             <article className="border-t border-ink-900/10 pt-16">
-              <TopicHeading eyebrow="Transport médical" title="Taxi conventionné à Chatou pour vos transports médicaux" />
+              <TopicHeading eyebrow="Transferts gares" title="Taxi Chatou vers les gares parisiennes" />
               <div className="mt-6 space-y-4 text-base leading-relaxed text-ink-800/75">
                 <p>
-                  Votre état de santé nécessite des soins réguliers ou ponctuels ? Nos taxis conventionnés
-                  par l’Assurance Maladie vous conduisent à vos consultations, séances de dialyse,
-                  chimiothérapie, radiothérapie, rééducation, examens d’imagerie ou hospitalisations. Le
-                  chauffeur est attentif, patient et habitué à accompagner des personnes à mobilité réduite
-                  ou fragiles.
+                  Rejoindre une gare parisienne avec des bagages, tôt le matin ou pour un train à
+                  heure fixe mérite d’être anticipé. Au départ de Chatou, nous vous déposons en
+                  porte-à-porte à la gare de votre choix, sans correspondance ni attente sur le quai.
+                  Vous nous communiquez l’heure de votre train : nous calons alors la prise en charge
+                  avec la marge nécessaire pour la traversée de Paris.
                 </p>
               </div>
 
               <H3>
-                <Stethoscope className="mb-1 mr-2 inline h-5 w-5 text-champagne-dark" aria-hidden strokeWidth={1.5} />
-                Réservez un taxi conventionné pour vos rendez-vous médicaux
+                <Train className="mb-1 mr-2 inline h-5 w-5 text-champagne-dark" aria-hidden strokeWidth={1.5} />
+                Vers quelles gares vous conduisons-nous ?
               </H3>
-              <p className="mt-3 text-base leading-relaxed text-ink-800/75">
-                Pour bénéficier d’une prise en charge, munissez-vous de :
-              </p>
               <ul className="mt-4 space-y-3">
                 {[
-                  'votre prescription médicale de transport (délivrée par votre médecin) ;',
-                  'votre carte Vitale et, le cas échéant, votre attestation de mutuelle ;',
-                  'votre convocation ou rendez-vous (date, heure, établissement).',
-                ].map((item) => (
-                  <li key={item} className="flex items-start gap-3 text-base leading-relaxed text-ink-800/75">
+                  ['Gare Saint-Lazare', 'la plus directe depuis l’Ouest francilien : Normandie et lignes Transilien.'],
+                  ['Gare Montparnasse', 'TGV vers l’Ouest et le Sud-Ouest (Bretagne, Atlantique).'],
+                  ['Gare de Lyon', 'TGV vers le Sud-Est et la Méditerranée.'],
+                  ['Gares du Nord et de l’Est', 'Eurostar, trains vers le Nord, l’Est et l’international.'],
+                ].map(([label, detail]) => (
+                  <li key={label} className="flex items-start gap-3 text-base leading-relaxed text-ink-800/75">
                     <Check className="mt-1 h-4 w-4 shrink-0 text-champagne-dark" aria-hidden strokeWidth={2.5} />
-                    <span>{item}</span>
+                    <span>
+                      <strong className="font-semibold text-ink-900">{label}</strong> : {detail}
+                    </span>
                   </li>
                 ))}
               </ul>
               <p className="mt-4 text-base leading-relaxed text-ink-800/75">
-                Selon votre situation et la prescription, le tiers payant peut s’appliquer et vous évite
-                l’avance de frais. Appelez-nous au{' '}
-                <a href={phoneHref} className="font-medium text-champagne-dark underline underline-offset-2 hover:text-ink-900">{phone}</a>{' '}
-                : nous vous guidons dans les démarches et pouvons programmer vos trajets récurrents
-                (par exemple des séances hebdomadaires).
+                Nous desservons aussi la gare RER A de Chatou–Croissy et les gares du secteur
+                (Houilles–Carrières, Le Vésinet–Le Pecq). Indiquez-nous votre horaire de train :
+                nous ajustons l’heure de prise en charge pour vous déposer à temps, bagages compris.
               </p>
             </article>
           </Reveal>
@@ -269,10 +267,10 @@ export function HomeGuide() {
                 Quel est le prix d’un taxi pour 20 km ?
               </H3>
               <p className="mt-3 text-base leading-relaxed text-ink-800/75">
-                À titre d’ordre de grandeur, une course de 20 km revient de jour à environ 23 € à 43 €,
-                selon que le taxi revient en charge (tarif A) ou à vide (tarif C) : prise en charge de
-                3,00 € plus le kilométrage. De nuit, le dimanche et les jours fériés, la fourchette monte.
-                L’attente et les suppléments s’ajoutent ; le taximètre fait foi. Vous retrouvez le détail
+                À titre d’ordre de grandeur, une course de 20 km revient de l’ordre de 43 € à 63 €,
+                prise en charge de 3,00 € comprise : la fourchette basse correspond à une course de
+                jour (environ 2 €/km, retour à vide), la fourchette haute à la nuit, au dimanche et
+                aux jours fériés (environ 3 €/km). Le taximètre fait foi. Vous retrouvez le détail
                 dans notre{' '}
                 <a href="#tarifs" className="font-medium text-champagne-dark underline underline-offset-2 hover:text-ink-900">grille tarifaire</a>.
               </p>
@@ -314,8 +312,8 @@ export function HomeGuide() {
               </H3>
               <p className="mt-3 text-base leading-relaxed text-ink-800/75">
                 Ponctualité, propreté du véhicule, courtoisie : ce sont les trois engagements sur lesquels
-                nous nous faisons juger. Particuliers, entreprises et patients nous font confiance au
-                quotidien pour leurs trajets réguliers comme pour leurs urgences. Notre service est noté{' '}
+                nous nous faisons juger. Particuliers, entreprises et voyageurs nous font confiance au
+                quotidien pour leurs trajets réguliers comme pour leurs départs à l’aéroport ou en gare. Notre service est noté{' '}
                 {googleBusiness.rating.toFixed(1).replace('.', ',')}/5 sur Google
                 ({googleBusiness.reviewCount} avis).
               </p>

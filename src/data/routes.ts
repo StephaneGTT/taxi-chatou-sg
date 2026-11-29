@@ -52,7 +52,7 @@ export const routes: TaxiRoute[] = [
     category: 'Aéroport',
     distanceKm: 45,
     durationMin: [40, 90],
-    priceRange: [80, 130],
+    priceRange: [90, 130],
     forfait: true,
     intro: [
       'Rejoindre l’aéroport Paris-Charles-de-Gaulle depuis Chatou suppose d’anticiper le trafic de l’A86 et de l’A1, en particulier tôt le matin et aux heures de pointe.',
@@ -156,7 +156,7 @@ export const routes: TaxiRoute[] = [
     category: 'Gare',
     distanceKm: 18,
     durationMin: [45, 80],
-    priceRange: [50, 80],
+    priceRange: [50, 70],
     intro: [
       'Saint-Lazare est la gare parisienne la plus naturelle depuis l’Ouest francilien, porte d’entrée vers la Normandie et de nombreuses lignes Transilien.',
       'Un taxi au départ de Chatou vous y dépose en porte-à-porte, une solution directe et confortable avec des bagages, en complément ou en alternative au RER A.',
@@ -196,6 +196,81 @@ export const routes: TaxiRoute[] = [
         question: 'Faut-il partir plus tôt pour la Gare de Lyon ?',
         answer:
           'Oui, car le trajet traverse Paris d’ouest en est. Nous intégrons une marge au calcul de l’heure de départ pour absorber le trafic et arriver sereinement.',
+      },
+    ],
+  },
+  {
+    slug: 'taxi-chatou-gare-du-nord',
+    destination: 'Gare de Paris-Nord',
+    shortName: 'Gare du Nord',
+    category: 'Gare',
+    distanceKm: 25,
+    durationMin: [45, 90],
+    priceRange: [60, 80],
+    intro: [
+      'La Gare du Nord, première gare d’Europe par le trafic, dessert le nord de la France, Londres (Eurostar) et Bruxelles : depuis Chatou, le trajet traverse Paris et dépend fortement de la circulation.',
+      'Nous anticipons ce temps de traversée pour vous déposer à l’heure, au plus près de l’entrée, prêt à embarquer avec vos bagages.',
+    ],
+    tips: [
+      'Prévoyez une marge confortable : la traversée de Paris est variable selon l’heure.',
+      'Indiquez votre heure de train (et votre horaire d’embarquement Eurostar le cas échéant).',
+      'Réservation conseillée aux heures de pointe.',
+    ],
+    faq: [
+      {
+        question: 'Desservez-vous l’Eurostar à la Gare du Nord ?',
+        answer:
+          'Oui. Indiquez votre heure d’embarquement Eurostar : nous intégrons la marge nécessaire pour les contrôles et vous déposons à l’entrée dédiée, au départ de Chatou.',
+      },
+    ],
+  },
+  {
+    slug: 'taxi-chatou-gare-de-l-est',
+    destination: 'Gare de Paris-Est',
+    shortName: 'Gare de l’Est',
+    category: 'Gare',
+    distanceKm: 25,
+    durationMin: [45, 90],
+    priceRange: [60, 80],
+    intro: [
+      'La Gare de l’Est dessert le Grand Est, l’Allemagne et le Luxembourg (TGV et TER) : voisine de la Gare du Nord, elle se situe à l’est de Paris, à bonne distance de Chatou.',
+      'Le trajet traverse l’agglomération : nous anticipons le trafic pour vous déposer hall des départs, à l’heure convenue, bagages compris.',
+    ],
+    tips: [
+      'Communiquez l’heure de votre train pour caler la prise en charge.',
+      'Prévoyez une marge : la traversée de Paris d’ouest en est est variable.',
+      'Réservation conseillée aux heures de pointe.',
+    ],
+    faq: [
+      {
+        question: 'Faut-il partir plus tôt pour la Gare de l’Est ?',
+        answer:
+          'Oui, car le trajet traverse Paris. Nous intégrons une marge au calcul de l’heure de départ depuis Chatou pour absorber le trafic et arriver sereinement.',
+      },
+    ],
+  },
+  {
+    slug: 'taxi-chatou-gare-montparnasse',
+    destination: 'Gare de Paris-Montparnasse',
+    shortName: 'Gare Montparnasse',
+    category: 'Gare',
+    distanceKm: 20,
+    durationMin: [35, 60],
+    priceRange: [50, 70],
+    intro: [
+      'Montparnasse est la grande gare des TGV vers l’Ouest et le Sud-Ouest (Bretagne, Pays de la Loire, Nouvelle-Aquitaine) : située sur la rive gauche, elle est accessible depuis Chatou en traversant le sud-ouest parisien.',
+      'Nous calons votre prise en charge sur l’horaire de votre train, pour un dépôt au plus près du hall des départs, avec vos bagages.',
+    ],
+    tips: [
+      'Indiquez votre heure de train et, si possible, le hall (1, 2, 3 ou Vaugirard).',
+      'Prévoyez une marge aux heures de pointe pour rejoindre la rive gauche.',
+      'Idéal avec des bagages ou en famille, sans correspondance.',
+    ],
+    faq: [
+      {
+        question: 'Le taxi dépose-t-il au plus près des quais à Montparnasse ?',
+        answer:
+          'Nous vous déposons au plus près de l’entrée du hall des départs, selon la circulation du secteur. Indiquez votre heure de train pour une prise en charge calée au départ de Chatou.',
       },
     ],
   },

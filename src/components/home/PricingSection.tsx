@@ -22,7 +22,7 @@ export function PricingSection({ city = 'Chatou' }: { city?: string }) {
         />
 
         {/* Chiffres clés */}
-        <div className="mt-12 grid gap-4 sm:grid-cols-3">
+        <div className="mt-12 grid gap-4 sm:grid-cols-2">
           {pricingHighlights.map((item, index) => (
             <Reveal key={item.label} delay={index * 80}>
               <div className="rounded-[var(--radius)] border border-ink-900/10 bg-white p-6 text-center shadow-sm">

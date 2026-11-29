@@ -7,7 +7,7 @@ import {
   MapPin,
   Star,
   Car,
-  Stethoscope,
+  TrainFront,
   type LucideIcon,
 } from 'lucide-react';
 
@@ -20,7 +20,7 @@ const icons: Record<string, LucideIcon> = {
   MapPin,
   Star,
   Car,
-  Stethoscope,
+  TrainFront,
 };
 
 type IconProps = {

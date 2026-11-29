@@ -15,8 +15,9 @@ export function AboutSection() {
             </h2>
             <div className="mt-6 space-y-4 text-base leading-relaxed text-ink-800/75">
               <p>
-                Pour vos déplacements privés, professionnels et médicaux, Stéphane soigne la
-                qualité de l’accueil, l’attention aux détails et la simplicité de réservation.
+                Pour vos transferts aéroports et gares comme pour vos déplacements privés et
+                professionnels, Stéphane soigne la qualité de l’accueil, l’attention aux détails et
+                la simplicité de réservation.
               </p>
               <p>
                 Nous partons de Chatou, Croissy-sur-Seine, Le Vésinet, Rueil-Malmaison et des

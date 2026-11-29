@@ -151,18 +151,16 @@ export default function CgvPage() {
                 </li>
               </ul>
 
-              <h2>8. Transport médical</h2>
+              <h2>8. Transferts gares</h2>
               <p>
-                Le Transporteur est taxi conventionné par l’Assurance Maladie. Il peut assurer vos
-                trajets de soins sur prescription médicale, avec prise en charge par l’Assurance
-                Maladie dans les conditions prévues par la réglementation. Le client présente sa
-                prescription médicale de transport ; la part éventuellement à sa charge (ticket
-                modérateur, franchise) reste due selon sa situation.
+                Le Transporteur assure vos liaisons de porte à porte vers et depuis les gares
+                parisiennes (Saint-Lazare, Montparnasse, Gare de Lyon, Gare du Nord, Gare de l’Est…)
+                ainsi que les gares du secteur (RER A, Transilien). Communiquez l’heure de votre
+                train afin que la prise en charge soit calée en conséquence.
               </p>
               <p>
-                En l’absence de prescription ou lorsque les conditions de prise en charge ne sont pas
-                réunies, le trajet vers un rendez-vous médical est assuré au tarif réglementé, sans
-                prise en charge CPAM.
+                La course est facturée au tarif réglementé affiché au taximètre ; un forfait à prix
+                fixe peut être convenu à l’avance.
               </p>
 
               <h2>9. Droit de rétractation</h2>

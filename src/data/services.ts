@@ -10,7 +10,7 @@ export const services: Service[] = [
       'Taxi aéroport au départ de Chatou (78) : Roissy-CDG, Orly, Le Bourget et Beauvais, 24h/24 et 7j/7. Forfait à prix fixe possible, réservation à l’avance.',
     tagline: 'Roissy CDG, Orly et Le Bourget en toute sérénité',
     cardDescription:
-      'Roissy-Charles-de-Gaulle, Orly, Le Bourget et Beauvais. Forfait aéroport à prix fixe, convenu à l’avance.',
+      'Roissy-Charles-de-Gaulle, Orly, Le Bourget et Beauvais. Possibilité de convenir d’un forfait fixé à l’avance, aussi bien pour l’aller que pour le retour.',
     icon: 'Plane',
     image: '/images/vehicule/taxi-chatou-skoda-enyaq-arriere.webp',
     imageAlt: 'Taxi Škoda Enyaq Coupé RS électrique à Chatou, prêt pour un transfert aéroport',
@@ -240,61 +240,60 @@ export const services: Service[] = [
     ],
   },
   {
-    slug: 'transport-medical',
-    name: 'Transport médical (CPAM)',
-    title: 'Transport médical conventionné (CPAM)',
-    metaTitle: 'Taxi conventionné CPAM à Chatou | Transport médical',
+    slug: 'transferts-gares',
+    name: 'Transferts gares',
+    title: 'Transferts gares parisiennes au départ de Chatou',
+    metaTitle: 'Taxi gare Chatou | Saint-Lazare, Montparnasse, Gare de Lyon',
     metaDescription:
-      'Taxi conventionné à Chatou (78) : transport médical remboursé sur prescription (CPAM), tiers payant. Consultations, hôpital, dialyse, cures. Réservez 7j/7.',
-    tagline: 'Vos trajets de soins pris en charge, sur prescription',
+      'Taxi au départ de Chatou (78) vers les gares parisiennes : Saint-Lazare, Montparnasse, Gare de Lyon, du Nord et de l’Est. Porte-à-porte avec bagages, 24h/24 et 7j/7.',
+    tagline: 'Saint-Lazare, Montparnasse, Gare de Lyon, du Nord et de l’Est',
     cardDescription:
-      'Taxi conventionné CPAM : consultations, hôpital, dialyse, cures. Sur prescription médicale, avec tiers payant.',
-    icon: 'Stethoscope',
+      'Toutes les gares parisiennes, de porte à porte avec vos bagages. Prise en charge calée sur l’horaire de votre train.',
+    icon: 'TrainFront',
     image: '/images/vehicule/taxi-chatou-skoda-enyaq-exterieur.webp',
-    imageAlt: 'Taxi conventionné à Chatou : Škoda Enyaq Coupé RS noire électrique, confortable pour le transport médical',
+    imageAlt: 'Taxi à Chatou pour vos transferts gares : Škoda Enyaq Coupé RS noire électrique',
     intro: [
-      'En tant que taxi conventionné par l’Assurance Maladie, nous assurons vos trajets de soins sur prescription médicale : consultations, examens, hospitalisations, séances de dialyse, de chimiothérapie ou cures. La prise en charge se fait à votre domicile, en douceur.',
-      'Le transport est assuré dans le cadre du conventionnement CPAM, avec le tiers payant lorsque les conditions sont réunies : vous présentez votre prescription médicale de transport, et nous vous accompagnons avec ponctualité et attention.',
+      'Rejoindre une gare parisienne avec des bagages, tôt le matin ou pour un train à heure fixe se prépare. Au départ de Chatou, nous vous déposons en porte-à-porte à la gare de votre choix, sans correspondance ni attente sur le quai.',
+      'Vous nous communiquez l’heure de votre train : nous calons la prise en charge avec la marge nécessaire pour la traversée de Paris et le dépôt au plus près de l’entrée.',
     ],
     benefits: [
       {
-        title: 'Conventionné CPAM',
+        title: 'Porte-à-porte direct',
         description:
-          'Transport assis professionnalisé pris en charge par l’Assurance Maladie, sur prescription médicale, avec tiers payant selon votre situation.',
+          'Une course privée de votre adresse à la gare, avec vos bagages, sans correspondance ni changement.',
       },
       {
-        title: 'Accompagnement attentionné',
+        title: 'Horaire calé sur le train',
         description:
-          'Une aide à la montée et à la descente, un véhicule électrique silencieux et confortable, adaptés aux personnes fragilisées ou âgées.',
+          'Vous indiquez l’heure de départ de votre train, nous prévoyons la marge nécessaire pour arriver sereinement.',
       },
       {
-        title: 'Ponctualité pour vos soins',
+        title: 'Toutes les grandes gares',
         description:
-          'Une prise en charge à l’heure pour vos rendez-vous récurrents (dialyse, séances), organisée à l’avance.',
+          'Saint-Lazare, Montparnasse, Gare de Lyon, Gare du Nord et Gare de l’Est, ainsi que la gare RER A Chatou–Croissy.',
       },
     ],
     practical: [
-      'Munissez-vous de votre prescription médicale de transport (bon de transport).',
-      'Précisez l’établissement, la date et l’heure du rendez-vous lors de la réservation.',
-      'Trajets récurrents (dialyse, cures) organisés à l’avance pour plus de sérénité.',
-      'Le tiers payant s’applique selon les conditions de prise en charge de l’Assurance Maladie.',
+      'Communiquez l’heure de votre train pour caler la prise en charge.',
+      'Idéal avec des bagages, tôt le matin ou pour une correspondance serrée.',
+      'Prise en charge à l’adresse de votre choix, à Chatou et dans les communes voisines.',
     ],
     destinations: [
-      'Hôpitaux et centres hospitaliers de l’Ouest parisien',
-      'Cliniques, cabinets et centres d’examens',
-      'Centres de dialyse et de radiothérapie',
-      'Établissements de soins et de cure',
+      'Gare de Paris-Saint-Lazare',
+      'Gare de Paris-Montparnasse',
+      'Gare de Paris-Lyon',
+      'Gares du Nord et de l’Est',
     ],
     faq: [
       {
-        question: 'Le transport médical est-il remboursé ?',
+        question: 'Vers quelles gares assurez-vous les transferts ?',
         answer:
-          'Oui, lorsque votre médecin établit une prescription médicale de transport. En tant que taxi conventionné, nous appliquons le tiers payant selon votre situation : vous n’avancez pas la part prise en charge par l’Assurance Maladie.',
+          'Nous desservons toutes les grandes gares parisiennes : Saint-Lazare, Montparnasse, Gare de Lyon, Gare du Nord et Gare de l’Est, ainsi que la gare RER A Chatou–Croissy et les gares du secteur.',
       },
       {
-        question: 'Que dois-je préparer pour un trajet conventionné ?',
+        question: 'À quelle heure dois-je partir pour mon train ?',
         answer:
-          'Votre prescription médicale de transport (bon de transport) et, le cas échéant, votre attestation de prise en charge. Indiquez-nous l’établissement, la date et l’heure de votre rendez-vous lors de la réservation.',
+          'Indiquez-nous l’heure de départ de votre train : nous calculons l’heure de prise en charge en tenant compte de la traversée de Paris et d’une marge raisonnable, pour arriver sans stress.',
       },
     ],
   },

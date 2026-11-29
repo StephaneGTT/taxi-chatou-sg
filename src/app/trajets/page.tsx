@@ -53,7 +53,9 @@ export default function TrajetsPage() {
                 <SectionHeading eyebrow="Destinations" title={group.category} />
                 <div className="mt-8 grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
                   {group.items.map((r, i) => {
-                    const price = estimatePriceRange(r.distanceKm);
+                    const price = r.priceRange
+                      ? { low: r.priceRange[0], high: r.priceRange[1] }
+                      : estimatePriceRange(r.distanceKm);
                     return (
                       <Reveal key={r.slug} delay={(i % 3) * 60}>
                         <Link
@@ -81,9 +83,10 @@ export default function TrajetsPage() {
             ))}
           </div>
           <p className="mt-12 max-w-2xl text-sm leading-relaxed text-ink-800/60">
-            Prix estimés selon le tarif réglementé des Yvelines (jour) ; plus élevés la nuit, le
-            dimanche et les jours fériés. Un forfait à prix fixe est possible vers les aéroports. Le
-            taximètre fait foi : <Link href="/#tarifs" className="text-champagne-dark underline underline-offset-2">voir la grille tarifaire</Link>.
+            Prix estimés selon le tarif réglementé des Yvelines. Le taximètre fait foi. La fourchette
+            basse correspond au tarif de jour, la fourchette haute au tarif de nuit, dimanche et jours
+            fériés. Un forfait à prix fixe est possible.{' '}
+            <Link href="/#tarifs" className="text-champagne-dark underline underline-offset-2">Voir la grille tarifaire</Link>.
           </p>
         </Container>
       </section>

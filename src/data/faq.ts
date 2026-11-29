@@ -15,12 +15,12 @@ export const homeFaq: FaqItem[] = [
   {
     question: 'Quel est le prix d’un taxi pour 20 km ?',
     answer:
-      'Comptez de l’ordre de 43 € à 63 € pour 20 km, prise en charge de 3,00 € comprise. La fourchette basse correspond à une course de jour (environ 2 €/km, retour à vide), la fourchette haute à la nuit, au dimanche et aux jours fériés (environ 3 €/km). L’attente et les suppléments s’ajoutent ; le taximètre fait foi.',
+      'Comptez de l’ordre de 43 € à 63 € pour 20 km, prise en charge de 3,00 € comprise. La fourchette basse correspond à une course de jour (environ 2 €/km, retour à vide), la fourchette haute à la nuit, au dimanche et aux jours fériés (environ 3 €/km). Le taximètre fait foi.',
   },
   {
     question: 'Comment calcule-t-on le prix d’une course ?',
     answer:
-      'Le taximètre additionne trois éléments : la prise en charge, la distance et le temps d’attente. Le tarif kilométrique varie selon le jour, l’heure et le retour du taxi, et des suppléments réglementés peuvent s’ajouter. Le minimum de course reste de 8 €.',
+      'Le taximètre additionne trois éléments : la prise en charge, la distance et le temps. Le tarif kilométrique varie selon le jour, l’heure et le retour du taxi, et des suppléments réglementés peuvent s’ajouter. Le minimum de course reste de 8 €.',
   },
   {
     question: 'Comment connaître le prix de ma course ?',
@@ -40,17 +40,12 @@ export const homeFaq: FaqItem[] = [
   {
     question: 'Proposez-vous un taxi 24h/24, y compris la nuit ?',
     answer:
-      'Oui, notre service fonctionne 24h/24 et 7j/7 : départ à l’aube pour un vol matinal, retour de soirée, course de nuit après le dernier RER. Un tarif de nuit réglementé s’applique en général entre 19h et 7h, ainsi que les dimanches et jours fériés ; le taximètre fait foi.',
+      'Oui, notre service fonctionne 24h/24 et 7j/7 : départ à l’aube pour un vol matinal, retour de soirée, course de nuit après le dernier RER. Un tarif de nuit réglementé s’applique entre 19h et 8h, ainsi que les dimanches et jours fériés ; le taximètre fait foi.',
   },
   {
     question: 'Peut-on réserver un taxi pour Orly ou Roissy depuis Chatou ?',
     answer:
-      'Oui. Nous assurons les transferts vers Paris-Charles-de-Gaulle, Orly et Le Bourget. Réservez à l’avance : précisez votre heure de départ ou votre numéro de vol, ainsi que vos passagers et bagages. Vous pouvez demander un forfait aéroport à prix fixe, convenu à l’avance, ou laisser le taximètre calculer le prix selon le tarif des Yvelines.',
-  },
-  {
-    question: 'Proposez-vous un taxi conventionné (transport médical remboursé) ?',
-    answer:
-      'Oui. Nous sommes taxi conventionné par l’Assurance Maladie : sur prescription médicale de transport, vos trajets de soins (consultations, examens, hôpital, dialyse, cures) sont pris en charge, avec le tiers payant selon votre situation. Munissez-vous de votre bon de transport lors de la réservation.',
+      'Oui. Nous assurons les transferts vers Paris-Charles-de-Gaulle, Orly, Beauvais et Le Bourget. Réservez à l’avance : précisez votre heure de départ et votre numéro de vol, ainsi que vos passagers et bagages. Nous pouvons convenir d’un forfait aéroport à prix fixe, convenu à l’avance, ou laisser le taximètre calculer le prix selon le tarif des Yvelines.',
   },
   {
     question: 'Quelles zones desservez-vous ?',

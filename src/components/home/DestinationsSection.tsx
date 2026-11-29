@@ -22,12 +22,12 @@ const featuredRoutes = [
   },
   {
     title: 'Paris & La Défense',
-    description: 'Déplacements professionnels ou privés ; réservation conseillée aux heures de pointe.',
+    description: 'Déplacements professionnels ou privés ; anticipez un délai suffisant aux heures de pointe pour les transferts vers Paris.',
     href: '/trajets/taxi-chatou-la-defense',
   },
   {
     title: 'Aéroports de Paris',
-    description: 'Roissy-CDG, Orly et Le Bourget, à l’horaire adapté à votre vol et vos bagages.',
+    description: 'Roissy-CDG, Orly, Le Bourget et Beauvais, à l’horaire adapté à votre vol et vos bagages.',
     href: '/services/transfert-aeroport',
   },
 ];

@@ -170,7 +170,6 @@ export function localBusinessSchema() {
       'Déplacements professionnels',
       'Trajets privés et sorties',
       'Mise à disposition de taxi avec chauffeur',
-      'Transport vers rendez-vous médicaux',
       'Tarifs taxi réglementés des Yvelines',
     ],
     // Note moyenne réelle issue de la fiche Google (reflète le contenu visible).
