@@ -161,6 +161,8 @@ export const routes: TaxiRoute[] = [
     distanceKm: 18,
     durationMin: [45, 80],
     priceRange: [50, 70],
+    heroImage: '/images/vehicule/taxi-chatou-skoda-enyaq-avant-parc.webp',
+    heroImageAlt: 'Taxi à Chatou prêt pour un transfert vers la Gare Saint-Lazare — Škoda Enyaq Coupé RS',
     intro: [
       'Saint-Lazare est la gare parisienne la plus naturelle depuis l’Ouest francilien, porte d’entrée vers la Normandie et de nombreuses lignes Transilien.',
       'Un taxi au départ de Chatou vous y dépose en porte-à-porte, une solution directe et confortable avec des bagages, en complément ou en alternative au RER A.',
@@ -186,6 +188,8 @@ export const routes: TaxiRoute[] = [
     distanceKm: 25,
     durationMin: [45, 90],
     priceRange: [60, 80],
+    heroImage: '/images/vehicule/taxi-chatou-skoda-enyaq-arriere-rue.webp',
+    heroImageAlt: 'Taxi à Chatou prêt pour un transfert vers la Gare de Lyon — Škoda Enyaq Coupé RS',
     intro: [
       'La Gare de Lyon, grand hub des TGV vers le Sud-Est et la Méditerranée, se situe à l’est de Paris : depuis Chatou, le trajet traverse l’agglomération et dépend fortement du trafic.',
       'Nous anticipons ce temps de traversée pour vous déposer à l’heure, hall des départs, prêt à embarquer.',
