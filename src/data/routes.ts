@@ -25,6 +25,10 @@ export type TaxiRoute = {
   priceRange?: [number, number];
   /** Un forfait à prix fixe est proposé (aéroports) */
   forfait?: boolean;
+  /** Photo optionnelle affichée dans le hero (sinon : hero texte seul). */
+  heroImage?: string;
+  /** Texte alternatif de la photo du hero (requis si `heroImage` est fournie). */
+  heroImageAlt?: string;
   /** 2 paragraphes d'introduction, propres à ce trajet */
   intro: [string, string];
   /** Conseils pratiques spécifiques */
@@ -207,6 +211,8 @@ export const routes: TaxiRoute[] = [
     distanceKm: 25,
     durationMin: [45, 90],
     priceRange: [60, 80],
+    heroImage: '/images/vehicule/taxi-chatou-skoda-enyaq-avant.webp',
+    heroImageAlt: 'Taxi à Chatou prêt pour un transfert vers la Gare du Nord — Škoda Enyaq Coupé RS',
     intro: [
       'La Gare du Nord, première gare d’Europe par le trafic, dessert le nord de la France, Londres (Eurostar) et Bruxelles : depuis Chatou, le trajet traverse Paris et dépend fortement de la circulation.',
       'Nous anticipons ce temps de traversée pour vous déposer à l’heure, au plus près de l’entrée, prêt à embarquer avec vos bagages.',
@@ -232,6 +238,8 @@ export const routes: TaxiRoute[] = [
     distanceKm: 25,
     durationMin: [45, 90],
     priceRange: [60, 80],
+    heroImage: '/images/vehicule/taxi-chatou-skoda-enyaq-arriere.webp',
+    heroImageAlt: 'Taxi à Chatou prêt pour un transfert vers la Gare de l’Est — Škoda Enyaq Coupé RS',
     intro: [
       'La Gare de l’Est dessert le Grand Est, l’Allemagne et le Luxembourg (TGV et TER) : voisine de la Gare du Nord, elle se situe à l’est de Paris, à bonne distance de Chatou.',
       'Le trajet traverse l’agglomération : nous anticipons le trafic pour vous déposer hall des départs, à l’heure convenue, bagages compris.',
@@ -257,6 +265,8 @@ export const routes: TaxiRoute[] = [
     distanceKm: 20,
     durationMin: [35, 60],
     priceRange: [50, 70],
+    heroImage: '/images/vehicule/taxi-chatou-skoda-enyaq-profil.webp',
+    heroImageAlt: 'Taxi à Chatou prêt pour un transfert vers la Gare Montparnasse — Škoda Enyaq Coupé RS',
     intro: [
       'Montparnasse est la grande gare des TGV vers l’Ouest et le Sud-Ouest (Bretagne, Pays de la Loire, Nouvelle-Aquitaine) : située sur la rive gauche, elle est accessible depuis Chatou en traversant le sud-ouest parisien.',
       'Nous calons votre prise en charge sur l’horaire de votre train, pour un dépôt au plus près du hall des départs, avec vos bagages.',

@@ -1,7 +1,8 @@
 import type { Metadata } from 'next';
 import { notFound } from 'next/navigation';
 import Link from 'next/link';
-import { ArrowRight, ArrowUpRight, Phone, Clock, MapPin, Euro, Check } from 'lucide-react';
+import Image from 'next/image';
+import { ArrowRight, ArrowUpRight, Phone, Clock, MapPin, Euro, Check, Car } from 'lucide-react';
 import { Container } from '@/components/ui/Container';
 import { Reveal } from '@/components/ui/Reveal';
 import { SectionHeading } from '@/components/ui/SectionHeading';
@@ -55,6 +56,36 @@ export default async function RoutePage({ params }: Params) {
     { icon: Euro, label: 'Prix estimé', value: `≈ ${price.low}–${price.high} €` },
   ];
 
+  const heroHeader = (
+    <>
+      <div className="flex items-center gap-3">
+        <span className="h-px w-10 shrink-0 bg-champagne" aria-hidden />
+        <span className="eyebrow text-champagne">
+          Trajet · {route.category} · au départ de Chatou
+        </span>
+      </div>
+      <h1
+        className="mt-5 max-w-3xl text-balance font-serif font-semibold leading-[1.05] tracking-[-0.02em]"
+        style={{ fontSize: 'clamp(2.1rem, 3.8vw, 3.4rem)' }}
+      >
+        Taxi Chatou <span className="text-champagne">→</span> {route.shortName}
+      </h1>
+      <p className="mt-5 max-w-2xl text-base leading-relaxed text-cream/80">{route.intro[0]}</p>
+      <div className="mt-8 flex flex-wrap gap-3">
+        <Button href="#reservation" size="lg">
+          Réserver ce trajet
+          <ArrowRight className="h-4 w-4" aria-hidden />
+        </Button>
+        {hasRealContact && (
+          <Button href={siteConfig.contact.phoneHref} variant="outline" size="lg">
+            <Phone className="h-4 w-4" aria-hidden strokeWidth={1.75} />
+            {siteConfig.contact.phone}
+          </Button>
+        )}
+      </div>
+    </>
+  );
+
   return (
     <>
       <JsonLd
@@ -79,31 +110,41 @@ export default async function RoutePage({ params }: Params) {
 
         <Container className="relative z-10">
           <Breadcrumb items={crumbs} tone="light" className="mb-8" />
-          <div className="flex items-center gap-3">
-            <span className="h-px w-10 shrink-0 bg-champagne" aria-hidden />
-            <span className="eyebrow text-champagne">
-              Trajet · {route.category} · au départ de Chatou
-            </span>
-          </div>
-          <h1
-            className="mt-5 max-w-3xl text-balance font-serif font-semibold leading-[1.05] tracking-[-0.02em]"
-            style={{ fontSize: 'clamp(2.1rem, 3.8vw, 3.4rem)' }}
-          >
-            Taxi Chatou <span className="text-champagne">→</span> {route.shortName}
-          </h1>
-          <p className="mt-5 max-w-2xl text-base leading-relaxed text-cream/80">{route.intro[0]}</p>
-          <div className="mt-8 flex flex-wrap gap-3">
-            <Button href="#reservation" size="lg">
-              Réserver ce trajet
-              <ArrowRight className="h-4 w-4" aria-hidden />
-            </Button>
-            {hasRealContact && (
-              <Button href={siteConfig.contact.phoneHref} variant="outline" size="lg">
-                <Phone className="h-4 w-4" aria-hidden strokeWidth={1.75} />
-                {siteConfig.contact.phone}
-              </Button>
-            )}
-          </div>
+
+          {route.heroImage ? (
+            <div className="grid items-center gap-10 lg:grid-cols-[1.05fr_0.95fr] lg:gap-14">
+              <div>{heroHeader}</div>
+
+              {/* Visuel encadré */}
+              <div className="relative">
+                <div className="relative aspect-[4/3] overflow-hidden rounded-[24px] shadow-[0_40px_90px_-45px_rgba(0,0,0,0.75)] ring-1 ring-champagne/20">
+                  <Image
+                    src={route.heroImage}
+                    alt={route.heroImageAlt ?? ''}
+                    fill
+                    priority
+                    sizes="(max-width: 1024px) 100vw, 46vw"
+                    className="object-cover"
+                  />
+                  <div
+                    className="absolute inset-0"
+                    style={{ background: 'linear-gradient(180deg, transparent 58%, rgba(7,21,44,0.5))' }}
+                    aria-hidden
+                  />
+                  <span className="absolute bottom-4 left-4 inline-flex items-center gap-2 rounded-full border border-white/15 bg-ink-900/70 px-3.5 py-1.5 text-xs font-medium text-cream backdrop-blur-sm">
+                    <Car className="h-3.5 w-3.5 text-champagne" aria-hidden />
+                    Škoda Enyaq Coupé RS · 100 % électrique
+                  </span>
+                </div>
+                <div
+                  aria-hidden
+                  className="absolute -bottom-2.5 -left-2.5 hidden h-16 w-16 rounded-bl-[24px] border-b-2 border-l-2 border-champagne/40 sm:block"
+                />
+              </div>
+            </div>
+          ) : (
+            heroHeader
+          )}
         </Container>
       </section>
 
