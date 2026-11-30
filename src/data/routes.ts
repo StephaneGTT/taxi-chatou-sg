@@ -168,7 +168,7 @@ export const routes: TaxiRoute[] = [
       'Un taxi au départ de Chatou vous y dépose en porte-à-porte, une solution directe et confortable avec des bagages, en complément ou en alternative au RER A.',
     ],
     tips: [
-      'Communiquez l’heure de votre train pour caler la prise en charge.',
+      'Indiquez l’heure de votre train pour un départ bien ajusté.',
       'La dépose se fait au plus près de l’entrée selon la circulation du secteur.',
       'Idéal avec des bagages ou tôt le matin, sans correspondance.',
     ],
@@ -197,7 +197,7 @@ export const routes: TaxiRoute[] = [
     tips: [
       'Prévoyez une marge confortable : la traversée de Paris est variable.',
       'Indiquez votre heure de train et, si possible, le hall (1 ou 2).',
-      'Réservation conseillée aux heures de pointe.',
+      'Aux heures de pointe, une réservation anticipée est conseillée.',
     ],
     faq: [
       {
@@ -224,7 +224,7 @@ export const routes: TaxiRoute[] = [
     tips: [
       'Prévoyez une marge confortable : la traversée de Paris est variable selon l’heure.',
       'Indiquez votre heure de train (et votre horaire d’embarquement Eurostar le cas échéant).',
-      'Réservation conseillée aux heures de pointe.',
+      'Pour un départ en heure de pointe, réservez à l’avance.',
     ],
     faq: [
       {
@@ -249,9 +249,9 @@ export const routes: TaxiRoute[] = [
       'Le trajet traverse l’agglomération : nous anticipons le trafic pour vous déposer hall des départs, à l’heure convenue, bagages compris.',
     ],
     tips: [
-      'Communiquez l’heure de votre train pour caler la prise en charge.',
+      'Indiquez l’heure de votre train pour un départ calé au plus juste.',
       'Prévoyez une marge : la traversée de Paris d’ouest en est est variable.',
-      'Réservation conseillée aux heures de pointe.',
+      'Aux heures de pointe, réservez de préférence la veille.',
     ],
     faq: [
       {
