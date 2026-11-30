@@ -46,9 +46,9 @@ export const locations: Location[] = [
           'Notre service est une solution de porte à porte, particulièrement utile avec des bagages, en soirée ou pour un trajet direct sans correspondance. Il fonctionne sur réservation.',
       },
       {
-        question: 'Desservez-vous les gares parisiennes depuis Croissy-sur-Seine ?',
+        question: 'Un trajet vers une gare parisienne se réserve-t-il à l’avance ?',
         answer:
-          'Oui. Nous assurons les liaisons vers les gares parisiennes (Saint-Lazare, Montparnasse, Gare de Lyon, du Nord, de l’Est) et la gare RER A Chatou–Croissy, de porte à porte, avec vos bagages.',
+          'Oui, de préférence. Communiquez l’heure de votre train : nous calons la prise en charge à Croissy-sur-Seine pour vous déposer à Saint-Lazare, Montparnasse ou Gare de Lyon, avec une marge pour la traversée de Paris.',
       },
     ],
   },
@@ -91,6 +91,11 @@ export const locations: Location[] = [
         answer:
           'Oui. Des abords des lacs aux villas et aux gares du RER A, la prise en charge se fait à l’adresse exacte de votre choix, pour un trajet direct et ponctuel.',
       },
+      {
+        question: 'Desservez-vous les gares RER A du Vésinet ?',
+        answer:
+          'Oui. Nous relions Le Vésinet-Centre et Le Vésinet–Le Pecq, mais aussi, en porte à porte, les gares parisiennes et les aéroports, sans correspondance ni attente sur le quai.',
+      },
     ],
   },
   {
@@ -131,6 +136,11 @@ export const locations: Location[] = [
         question: 'Desservez-vous toute la commune de Montesson ?',
         answer:
           'Oui, du centre aux quartiers de la plaine et des bords de Seine. La prise en charge se fait à l’adresse de votre choix, sur réservation.',
+      },
+      {
+        question: 'Montesson étant peu desservie par le train, le taxi est-il adapté ?',
+        answer:
+          'Tout à fait. Sans gare sur la commune, le taxi vous relie directement à la gare de Sartrouville, au RER A ou aux aéroports, à toute heure, depuis la plaine comme depuis les quartiers résidentiels.',
       },
     ],
   },
@@ -174,9 +184,9 @@ export const locations: Location[] = [
           'Oui. Rueil-Malmaison est à quelques minutes de La Défense : nous organisons vos déplacements professionnels de porte à porte, ponctuels, sur réservation.',
       },
       {
-        question: 'Desservez-vous les gares parisiennes depuis Rueil-Malmaison ?',
+        question: 'Quelle gare parisienne desservez-vous le plus souvent depuis Rueil ?',
         answer:
-          'Oui. Nous assurons les liaisons vers les gares parisiennes (Saint-Lazare, Montparnasse, Gare de Lyon, du Nord, de l’Est) et la gare RER A, de porte à porte, avec vos bagages.',
+          'Le plus souvent Saint-Lazare et la Gare de Lyon, selon votre destination. Nous assurons aussi la gare RER A de Rueil et les autres gares parisiennes, en anticipant le trafic vers Paris.',
       },
     ],
   },
@@ -278,9 +288,9 @@ export const locations: Location[] = [
           'Oui. Nous assurons les transferts depuis et vers la gare de Houilles–Carrières, ainsi que vers les gares parisiennes. Par ailleurs, nous vous déposons à l’adresse de votre choix, sans correspondance.',
       },
       {
-        question: 'Desservez-vous les gares parisiennes depuis Houilles ?',
+        question: 'Depuis Houilles, comment rejoindre une gare parisienne ?',
         answer:
-          'Oui. Au départ de la gare Houilles–Carrières ou de votre adresse, nous assurons les liaisons vers les gares parisiennes (Saint-Lazare, Montparnasse, Gare de Lyon, du Nord, de l’Est), de porte à porte, avec vos bagages.',
+          'Au départ de votre adresse ou de la gare Houilles–Carrières, nous vous conduisons à Saint-Lazare, à la Gare du Nord ou à la Gare de Lyon, de porte à porte avec vos bagages, sans correspondance ni attente sur le quai.',
       },
     ],
   },
@@ -325,9 +335,9 @@ export const locations: Location[] = [
           'Oui. Nous assurons les transferts depuis et vers la gare Le Vésinet–Le Pecq (RER A), ainsi que vers les gares parisiennes. Par ailleurs, nous vous déposons à l’adresse de votre choix, sans correspondance.',
       },
       {
-        question: 'Desservez-vous les gares parisiennes depuis Le Pecq ?',
+        question: 'Le taxi est-il utile pour un départ en train depuis Le Pecq ?',
         answer:
-          'Oui. Depuis la gare Le Vésinet–Le Pecq ou votre adresse, nous assurons les liaisons vers les gares parisiennes (Saint-Lazare, Montparnasse, Gare de Lyon, du Nord, de l’Est), de porte à porte, avec vos bagages.',
+          'Oui, surtout avec des bagages ou tôt le matin : plutôt que le RER A et ses correspondances, nous vous déposons directement à Saint-Lazare, Montparnasse ou Gare de Lyon, à l’heure de votre train.',
       },
     ],
   },
@@ -372,9 +382,9 @@ export const locations: Location[] = [
           'Oui. Nanterre est aux portes de La Défense : nous organisons vos déplacements professionnels de porte à porte, ponctuels, sur réservation. Par ailleurs, nous desservons Paris et les gares parisiennes.',
       },
       {
-        question: 'Desservez-vous les gares parisiennes depuis Nanterre ?',
+        question: 'Rejoignez-vous les gares parisiennes depuis Nanterre ?',
         answer:
-          'Oui. Nous assurons les liaisons vers les gares parisiennes (Saint-Lazare, Montparnasse, Gare de Lyon, du Nord, de l’Est) et la gare RER A, de porte à porte, avec vos bagages.',
+          'Oui. Depuis le quartier d’affaires, l’université ou les zones résidentielles, nous relions Saint-Lazare, la Gare de Lyon et les autres gares via le RER A, de porte à porte, avec vos bagages.',
       },
     ],
   },
