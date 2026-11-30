@@ -24,7 +24,7 @@ import { buildMetadata, homePageGraph } from '@/lib/seo';
 export const metadata: Metadata = buildMetadata({
   title: 'Taxi Chatou - Réservation 24h/24 7j/7 | Taxi Stéphane Géatti',
   description:
-    'Taxi à Chatou (78), 24h/24 et 7j/7 : gares, aéroports (Orly, Roissy), déplacements professionnels et privés, tarifs réglementés. Réservez en ligne.',
+    'Taxi à Chatou avec Stéphane Géatti, 24h/24 et 7j/7 : gares, aéroports (Orly, Roissy), trajets professionnels et privés, tarifs réglementés. Réservez en ligne.',
   path: '/',
   absoluteTitle: true,
 });
