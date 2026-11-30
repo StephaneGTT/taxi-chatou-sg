@@ -22,7 +22,7 @@ import { buildMetadata, homePageGraph } from '@/lib/seo';
 // Title + meta description propres à l'accueil (mot-clé « taxi à Chatou » en début).
 // buildMetadata aligne automatiquement Open Graph et Twitter sur ce titre/description.
 export const metadata: Metadata = buildMetadata({
-  title: 'Taxi Chatou (78) - Réservation 24h/24 7j/7 | Taxi Stéphane Géatti',
+  title: 'Taxi Chatou - Réservation 24h/24 7j/7 | Taxi Stéphane Géatti',
   description:
     'Taxi à Chatou (78), 24h/24 et 7j/7 : gares, aéroports (Orly, Roissy), déplacements professionnels et privés, tarifs réglementés. Réservez en ligne.',
   path: '/',
