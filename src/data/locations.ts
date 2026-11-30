@@ -16,20 +16,22 @@ export const locations: Location[] = [
       'Taxi à Croissy-sur-Seine 24h/24 et 7j/7 : gare RER A Chatou–Croissy, aéroports Orly et Roissy, transferts gares. Réservez en ligne ou par téléphone.',
     postalCode: '78290',
     tagline: 'Votre taxi de proximité à Croissy-sur-Seine',
+    heroLede:
+      'Des quais de Seine aux quartiers pavillonnaires, nous assurons vos transferts aéroports et vos liaisons vers les gares depuis Croissy-sur-Seine. Voisine immédiate de Chatou, la commune partage la gare RER A Chatou–Croissy : notre taxi complète le train en porte à porte, 24h/24 et 7j/7, sur réservation.',
     context: [
       'Croissy-sur-Seine, commune résidentielle des bords de Seine, est la voisine immédiate de Chatou, avec laquelle elle partage la gare RER A Chatou–Croissy.',
       'Entre le centre-ville, les quais et les quartiers pavillonnaires, les besoins de transport y sont nombreux : aéroports, gares, trajets professionnels et sorties.',
     ],
     needs: [
       'Transferts aéroports au départ du centre ou des quartiers résidentiels.',
-      'Transferts vers les gares parisiennes (Saint-Lazare, Montparnasse, Gare de Lyon…).',
+      'Liaisons vers Saint-Lazare, Montparnasse et la gare RER A Chatou–Croissy.',
       'Déplacements professionnels vers Paris, La Défense et les gares.',
       'Compléments ou alternatives au RER A pour les trajets avec bagages.',
     ],
     destinations: [
       { label: 'Roissy CDG / Orly', detail: 'Transferts aéroports organisés.' },
       { label: 'La Défense', detail: 'Déplacements d’affaires.' },
-      { label: 'Gares parisiennes', detail: 'Saint-Lazare, Montparnasse, Gare de Lyon…' },
+      { label: 'Gares parisiennes', detail: 'Saint-Lazare, Montparnasse et le RER A Chatou–Croissy.' },
       { label: 'Chatou & communes voisines', detail: 'Liaisons locales.' },
     ],
     practical: [
@@ -60,20 +62,22 @@ export const locations: Location[] = [
       'Taxi au Vésinet 24h/24 et 7j/7 : gares RER A, Orly, Roissy CDG, transferts gares. Réservez en ligne ou par téléphone, tarif annoncé avant le départ.',
     postalCode: '78110',
     tagline: 'Votre taxi de proximité au Vésinet',
+    heroLede:
+      'Dans la ville-parc du Vésinet, des abords des lacs aux gares du RER A, nous organisons vos transferts aéroports, vos liaisons vers les gares parisiennes et vos déplacements professionnels. Un service soigné et ponctuel, de porte à porte, 24h/24 et 7j/7, sur réservation.',
     context: [
       'Le Vésinet, ville-parc réputée pour ses lacs et son urbanisme paysager, est l’une des communes résidentielles les plus prisées de l’Ouest parisien, desservie par le RER A.',
       'Voisine de Chatou, elle appelle un service de transport soigné et ponctuel, des abords de ses lacs jusqu’aux gares du RER A (Le Vésinet-Centre, Le Vésinet–Le Pecq).',
     ],
     needs: [
       'Transferts aéroports au départ du Vésinet.',
-      'Transferts vers les gares parisiennes (Saint-Lazare, Montparnasse, Gare de Lyon…).',
+      'Dessertes des gares parisiennes : Saint-Lazare, Gare du Nord, Montparnasse.',
       'Déplacements professionnels vers Paris et La Défense.',
       'Trajets privés pour sorties et événements.',
     ],
     destinations: [
       { label: 'Roissy CDG / Orly', detail: 'Transferts aéroports.' },
       { label: 'La Défense', detail: 'Trajets d’affaires.' },
-      { label: 'Gares parisiennes', detail: 'Saint-Lazare, Montparnasse, Gare de Lyon…' },
+      { label: 'Gares parisiennes', detail: 'Saint-Lazare, Gare du Nord, Montparnasse.' },
       { label: 'Chatou & communes voisines', detail: 'Liaisons locales.' },
     ],
     practical: [
@@ -99,20 +103,22 @@ export const locations: Location[] = [
       'Taxi à Montesson 24h/24 et 7j/7 : départ à domicile, aéroports, transferts gares. Réservez en ligne ou par téléphone, réponse rapide.',
     postalCode: '78360',
     tagline: 'Votre taxi de proximité à Montesson',
+    heroLede:
+      'À Montesson, de la plaine maraîchère aux quartiers résidentiels, le taxi apporte une réponse directe là où les transports en commun se font rares. Nous assurons vos transferts aéroports, vos liaisons vers les gares et vos trajets du quotidien, de porte à porte, 24h/24 et 7j/7, sur réservation.',
     context: [
       'Montesson, connue pour sa plaine maraîchère et ses quartiers résidentiels, est une commune voisine de Chatou, à deux pas de la boucle de la Seine et des grands axes (A14).',
       'Moins desservie par les transports en commun, elle se prête particulièrement au transport de porte à porte, pour les aéroports comme pour les rendez-vous du quotidien.',
     ],
     needs: [
       'Transferts aéroports au départ de Montesson.',
-      'Transferts vers les gares parisiennes (Saint-Lazare, Montparnasse, Gare de Lyon…).',
+      'Liaisons vers les gares parisiennes et la gare de Sartrouville.',
       'Déplacements professionnels vers Paris, La Défense et les gares.',
       'Trajets privés et liaisons locales.',
     ],
     destinations: [
       { label: 'Roissy CDG / Orly', detail: 'Transferts aéroports organisés.' },
       { label: 'La Défense', detail: 'Déplacements d’affaires.' },
-      { label: 'Gares parisiennes', detail: 'Saint-Lazare, Montparnasse, Gare de Lyon…' },
+      { label: 'Gares parisiennes', detail: 'Saint-Lazare, Gare de Lyon, Montparnasse.' },
       { label: 'Chatou & Sartrouville', detail: 'Liaisons locales.' },
     ],
     practical: [
@@ -138,6 +144,8 @@ export const locations: Location[] = [
       'Taxi à Rueil-Malmaison 24h/24 et 7j/7 : RER A, La Défense, aéroports Orly et Roissy, transferts gares. Réservez en ligne ou par téléphone.',
     postalCode: '92500',
     tagline: 'Votre taxi de proximité à Rueil-Malmaison',
+    heroLede:
+      'Aux portes de La Défense, Rueil-Malmaison mêle pôles d’affaires, quartiers résidentiels et sites comme le château de Malmaison. Nous y assurons vos déplacements professionnels, vos transferts aéroports et vos liaisons vers les gares, de porte à porte, 24h/24 et 7j/7, sur réservation.',
     context: [
       'Rueil-Malmaison, grande ville des Hauts-de-Seine aux portes de l’Ouest parisien, est voisine de Chatou et desservie par le RER A, à quelques minutes de La Défense.',
       'Entre pôles d’affaires, quartiers résidentiels et sites comme le château de Malmaison, les besoins de transport y sont variés, du déplacement professionnel au transfert vers une gare.',
@@ -145,13 +153,13 @@ export const locations: Location[] = [
     needs: [
       'Déplacements professionnels vers La Défense et Paris.',
       'Transferts aéroports au départ de Rueil-Malmaison.',
-      'Transferts vers les gares parisiennes (Saint-Lazare, Montparnasse, Gare de Lyon…).',
+      'Dessertes de Saint-Lazare, Gare de Lyon et de la gare RER A de Rueil.',
       'Trajets privés, sorties et liaisons locales.',
     ],
     destinations: [
       { label: 'La Défense', detail: 'Déplacements d’affaires, à quelques minutes.' },
       { label: 'Roissy CDG / Orly', detail: 'Transferts aéroports organisés.' },
-      { label: 'Gares parisiennes', detail: 'Saint-Lazare, Montparnasse, Gare de Lyon…' },
+      { label: 'Gares parisiennes', detail: 'Saint-Lazare, Gare de Lyon, Gare du Nord.' },
       { label: 'Chatou & Paris Ouest', detail: 'Liaisons locales et professionnelles.' },
     ],
     practical: [
@@ -182,6 +190,8 @@ export const locations: Location[] = [
       'Taxi à Carrières-sur-Seine 24h/24 et 7j/7 : gare, aéroports Orly et Roissy, transferts gares. Réservez en ligne ou par téléphone.',
     postalCode: '78420',
     tagline: 'Votre taxi de proximité à Carrières-sur-Seine',
+    heroLede:
+      'Nichée dans la boucle de la Seine, Carrières-sur-Seine n’a pas de gare sur son territoire : notre taxi relie directement vos coteaux et vos quais au RER A de Chatou–Croissy, aux aéroports et aux gares parisiennes, sans correspondance, 24h/24 et 7j/7, sur réservation.',
     context: [
       'Carrières-sur-Seine, nichée dans la boucle de la Seine entre Chatou et Houilles, est une commune résidentielle au cadre préservé.',
       'Ses coteaux, ses quais et ses quartiers pavillonnaires appellent un transport de porte à porte pratique, pour les aéroports comme pour les trajets du quotidien.',
@@ -189,14 +199,14 @@ export const locations: Location[] = [
     ],
     needs: [
       'Transferts aéroports au départ de Carrières-sur-Seine.',
-      'Transferts vers les gares parisiennes (Saint-Lazare, Montparnasse, Gare de Lyon…).',
+      'Liaisons vers Saint-Lazare, Montparnasse et la gare Houilles–Carrières.',
       'Déplacements professionnels vers Paris et La Défense.',
       'Liaisons vers les gares et les communes voisines.',
     ],
     destinations: [
       { label: 'Roissy CDG / Orly', detail: 'Transferts aéroports.' },
       { label: 'La Défense', detail: 'Déplacements d’affaires.' },
-      { label: 'Gares parisiennes', detail: 'Saint-Lazare, Montparnasse, Gare de Lyon…' },
+      { label: 'Gares parisiennes', detail: 'Saint-Lazare, Montparnasse, Gare de l’Est.' },
       { label: 'Chatou & Houilles', detail: 'Liaisons locales.' },
     ],
     practical: [
@@ -232,6 +242,8 @@ export const locations: Location[] = [
       'Taxi à Houilles 24h/24 et 7j/7 : gare Houilles–Carrières, aéroports, transferts gares. Réservez en ligne ou par téléphone.',
     postalCode: '78800',
     tagline: 'Votre taxi de proximité à Houilles',
+    heroLede:
+      'À Houilles, en complément de la gare Houilles–Carrières (Transilien J et L), le taxi vous emmène de porte à porte vers les aéroports et les gares parisiennes. Utile avec des bagages, en soirée ou pour un départ matinal, notre service fonctionne 24h/24 et 7j/7, sur réservation.',
     context: [
       'Houilles, commune animée de l’Ouest parisien proche de Chatou, est desservie par la gare Houilles–Carrières-sur-Seine (Transilien lignes J et L, RER A à proximité).',
       'Son tissu résidentiel dense et ses commerces génèrent de nombreux besoins de transport, des transferts aéroports aux liaisons vers les gares.',
@@ -239,14 +251,14 @@ export const locations: Location[] = [
     ],
     needs: [
       'Transferts aéroports au départ de Houilles.',
-      'Transferts vers les gares parisiennes (Saint-Lazare, Montparnasse, Gare de Lyon…).',
+      'Dessertes des gares parisiennes depuis la gare Houilles–Carrières.',
       'Déplacements professionnels vers Paris et La Défense.',
       'Compléments à la gare pour les trajets avec bagages ou horaires décalés.',
     ],
     destinations: [
       { label: 'Roissy CDG / Orly', detail: 'Transferts aéroports organisés.' },
       { label: 'La Défense', detail: 'Déplacements d’affaires.' },
-      { label: 'Gares parisiennes', detail: 'Saint-Lazare, Montparnasse, Gare de Lyon…' },
+      { label: 'Gares parisiennes', detail: 'Saint-Lazare, Gare du Nord, Gare de Lyon.' },
       { label: 'Chatou & Sartrouville', detail: 'Liaisons locales.' },
     ],
     practical: [
@@ -282,6 +294,8 @@ export const locations: Location[] = [
       'Taxi au Pecq (78) 24h/24 et 7j/7 : gare RER A Le Vésinet–Le Pecq, aéroports Orly et Roissy, transferts gares. Réservez en ligne ou par téléphone.',
     postalCode: '78230',
     tagline: 'Votre taxi de proximité au Pecq',
+    heroLede:
+      'Au pied de Saint-Germain-en-Laye, le long des bords de Seine, Le Pecq partage la gare RER A Le Vésinet–Le Pecq. Nous complétons le train par une liaison directe vers les aéroports, les gares parisiennes et vos rendez-vous, de porte à porte, 24h/24 et 7j/7, sur réservation.',
     context: [
       'Le Pecq, commune des bords de Seine au pied de Saint-Germain-en-Laye, est voisine du Vésinet et toute proche de Chatou.',
       'Entre les quais, le centre et les quartiers résidentiels, les besoins de transport y sont nombreux : aéroports, gares, trajets professionnels et sorties.',
@@ -289,14 +303,14 @@ export const locations: Location[] = [
     ],
     needs: [
       'Transferts aéroports au départ du Pecq.',
-      'Transferts vers les gares parisiennes (Saint-Lazare, Montparnasse, Gare de Lyon…).',
+      'Liaisons vers les gares parisiennes et la gare Le Vésinet–Le Pecq.',
       'Déplacements professionnels vers Paris et La Défense.',
       'Compléments au RER A pour les trajets avec bagages ou horaires décalés.',
     ],
     destinations: [
       { label: 'Roissy CDG / Orly', detail: 'Transferts aéroports organisés.' },
       { label: 'La Défense', detail: 'Déplacements d’affaires.' },
-      { label: 'Gares parisiennes', detail: 'Saint-Lazare, Montparnasse, Gare de Lyon…' },
+      { label: 'Gares parisiennes', detail: 'Saint-Lazare, Montparnasse, Le Vésinet–Le Pecq.' },
       { label: 'Chatou & Le Vésinet', detail: 'Liaisons locales.' },
     ],
     practical: [
@@ -327,6 +341,8 @@ export const locations: Location[] = [
       'Taxi à Nanterre (92) 24h/24 et 7j/7 : La Défense, RER A, aéroports Orly et Roissy, transferts gares. Réservez en ligne ou par téléphone.',
     postalCode: '92000',
     tagline: 'Votre taxi de proximité à Nanterre',
+    heroLede:
+      'Préfecture des Hauts-de-Seine aux portes de La Défense, Nanterre conjugue quartier d’affaires, université et zones résidentielles. Nous y assurons vos déplacements professionnels, vos transferts aéroports et vos liaisons vers les gares, de porte à porte, 24h/24 et 7j/7, sur réservation.',
     context: [
       'Nanterre, préfecture des Hauts-de-Seine aux portes de La Défense, est voisine de Rueil-Malmaison et proche de Chatou.',
       'Entre le quartier d’affaires, l’université et les zones résidentielles, les besoins de transport y sont variés : aéroports, déplacements professionnels, gares et trajets du quotidien.',
@@ -335,13 +351,13 @@ export const locations: Location[] = [
     needs: [
       'Déplacements professionnels vers La Défense et Paris.',
       'Transferts aéroports au départ de Nanterre.',
-      'Transferts vers les gares parisiennes (Saint-Lazare, Montparnasse, Gare de Lyon…).',
+      'Dessertes de Saint-Lazare, Gare de Lyon et des gares via le RER A.',
       'Liaisons vers les gares et les communes voisines.',
     ],
     destinations: [
       { label: 'La Défense', detail: 'Déplacements d’affaires de porte à porte.' },
       { label: 'Roissy CDG / Orly', detail: 'Transferts aéroports organisés.' },
-      { label: 'Gares parisiennes', detail: 'Saint-Lazare, Montparnasse, Gare de Lyon…' },
+      { label: 'Gares parisiennes', detail: 'Saint-Lazare, Gare de Lyon, RER A.' },
       { label: 'Chatou & Rueil-Malmaison', detail: 'Liaisons locales.' },
     ],
     practical: [
