@@ -48,6 +48,13 @@ const nextConfig = {
         destination: '/',
         permanent: true,
       },
+      {
+        // Ancienne prestation « transport médical (CPAM) » supprimée (le client ne cible
+        // plus cette clientèle) : l'URL indexée est redirigée vers l'accueil.
+        source: '/services/transport-medical',
+        destination: '/',
+        permanent: true,
+      },
     ];
   },
 };
