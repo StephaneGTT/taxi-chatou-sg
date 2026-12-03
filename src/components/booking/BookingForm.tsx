@@ -66,6 +66,24 @@ function ceilToSlot(d: Date): Date {
   return x;
 }
 
+/** Heure de départ par défaut proposée lorsque le premier créneau réservable tombe en pleine nuit. */
+const DEFAULT_DAYTIME_HOUR = 8;
+/** Avant cette heure, on considère que le créneau est « nocturne » et peu pertinent par défaut. */
+const NIGHT_UNTIL_HOUR = 7;
+
+/**
+ * Créneau proposé par défaut : le premier créneau réservable, mais jamais en pleine nuit.
+ * Si ce créneau tombe entre 00:00 et 06:59, on propose plutôt 08:00 le même jour.
+ * La contrainte des 4 h (min) reste inchangée : les créneaux antérieurs restent bloqués.
+ */
+function defaultSlot(min: Date): Date {
+  const x = new Date(min);
+  if (x.getHours() < NIGHT_UNTIL_HOUR) {
+    x.setHours(DEFAULT_DAYTIME_HOUR, 0, 0, 0);
+  }
+  return x;
+}
+
 function buildEmailBody(data: BookingInput): string {
   return [
     'Bonjour,',
@@ -114,8 +132,10 @@ export function BookingForm() {
   useEffect(() => {
     const mb = ceilToSlot(new Date(Date.now() + LEAD_HOURS * 60 * 60 * 1000));
     setMinBookable(mb);
-    setDate(localDateISO(mb));
-    setHeure(localTime(mb));
+    // Valeur pré-remplie : premier créneau réservable, mais jamais à minuit (cf. defaultSlot).
+    const def = defaultSlot(mb);
+    setDate(localDateISO(def));
+    setHeure(localTime(def));
   }, []);
 
   const minDateISO = minBookable ? localDateISO(minBookable) : todayISO();
