@@ -245,7 +245,7 @@ export const services: Service[] = [
     title: 'Transferts gares parisiennes au départ de Chatou',
     metaTitle: 'Taxi gare Chatou | Saint-Lazare, Montparnasse, Gare de Lyon',
     metaDescription:
-      'Taxi au départ de Chatou (78) vers les gares parisiennes : Saint-Lazare, Montparnasse, Gare de Lyon, du Nord et de l’Est. Porte-à-porte avec bagages, 24h/24 et 7j/7.',
+      'Taxi de Chatou vers les gares parisiennes : Saint-Lazare, Montparnasse, Gare de Lyon, du Nord et de l’Est. Porte-à-porte avec bagages, 24h/24 et 7j/7.',
     tagline: 'Saint-Lazare, Montparnasse, Gare de Lyon, du Nord et de l’Est',
     cardDescription:
       'Toutes les gares parisiennes, de porte à porte avec vos bagages. Prise en charge calée sur l’horaire de votre train.',
