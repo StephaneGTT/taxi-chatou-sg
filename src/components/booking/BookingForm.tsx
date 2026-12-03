@@ -391,7 +391,7 @@ export function BookingForm() {
             <div>
               <label
                 htmlFor={field('arriveeSouhaitee')}
-                className="mb-2 block text-xs font-semibold text-ink-900"
+                className="mb-2 block text-xs font-semibold text-ink-900 sm:min-h-[2rem]"
               >
                 Heure d’arrivée souhaitée{' '}
                 <span className="font-normal text-ink-900/50">(gare / aéroport, facultatif)</span>
@@ -409,7 +409,7 @@ export function BookingForm() {
             <div>
               <label
                 htmlFor={field('volTrainHeure')}
-                className="mb-2 block text-xs font-semibold text-ink-900"
+                className="mb-2 block text-xs font-semibold text-ink-900 sm:min-h-[2rem]"
               >
                 Heure de votre vol ou train{' '}
                 <span className="font-normal text-ink-900/50">(facultatif)</span>
