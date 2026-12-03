@@ -393,6 +393,8 @@ export const locations: Location[] = [
     name: 'Ouest parisien',
     title: 'Taxi dans l’Ouest parisien',
     postalCode: '78',
+    metaDescription:
+      'Taxi dans l’Ouest parisien et les Yvelines (78) 24h/24 et 7j/7 : Paris, La Défense, aéroports Orly et Roissy, gares. Réservez en ligne ou par téléphone.',
     tagline: 'Un service de proximité dans tout l’Ouest parisien',
     bookingCity: 'Chatou',
     heroLede:
