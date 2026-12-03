@@ -65,6 +65,16 @@
     background: var(--champagne);
     color: var(--ink-900);
   }
+
+  /* Champs date / heure : sur iOS Safari, le contrôle natif a une largeur
+     intrinsèque large qui, dans une grille (min-width: auto par défaut), déborde
+     la colonne vers la droite. min-width: 0 autorise la réduction à 100 % ;
+     le sélecteur natif (icône calendrier) reste intact sur tous les navigateurs. */
+  input[type='date'],
+  input[type='time'] {
+    min-width: 0;
+    max-width: 100%;
+  }
 }
 
 /* ===========================================================================

@@ -596,7 +596,7 @@ function Field({
     : children;
 
   return (
-    <div>
+    <div className="min-w-0">
       <label htmlFor={id} className="mb-2 block text-xs font-semibold text-ink-900">
         {label}
         {required && (
