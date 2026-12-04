@@ -75,6 +75,21 @@
     min-width: 0;
     max-width: 100%;
   }
+
+  /* iOS Safari : la valeur du contrôle (::-webkit-date-and-time-value) possède
+     une largeur intrinsèque, des marges et un alignement centré qui la poussent
+     hors du champ vers la droite. On la cale à gauche, sans marge ni largeur
+     mini, pour qu'elle reste dans la bordure ; le sélecteur natif reste intact. */
+  input[type='date']::-webkit-date-and-time-value,
+  input[type='time']::-webkit-date-and-time-value {
+    text-align: left;
+    margin: 0;
+    min-width: 0;
+  }
+  input[type='date']::-webkit-datetime-edit,
+  input[type='time']::-webkit-datetime-edit {
+    padding: 0;
+  }
 }
 
 /* ===========================================================================
