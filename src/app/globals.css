@@ -74,6 +74,13 @@
   input[type='time'] {
     min-width: 0;
     max-width: 100%;
+    /* On neutralise l'apparence native : sur iOS, le contrôle natif impose un
+       dimensionnement intrinsèque qui déborde la colonne. box-sizing + hauteur
+       explicite recréent un champ stable ; l'icône calendrier
+       (::-webkit-calendar-picker-indicator) reste affichée et cliquable. */
+    -webkit-appearance: none;
+    appearance: none;
+    min-height: 2.75rem;
   }
 
   /* iOS Safari : la valeur du contrôle (::-webkit-date-and-time-value) possède
