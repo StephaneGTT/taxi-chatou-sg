@@ -1,6 +1,6 @@
 'use client';
 
-import { useCallback, useEffect, useState } from 'react';
+import { useCallback, useEffect, useRef, useState, type TouchEvent as ReactTouchEvent } from 'react';
 import Image from 'next/image';
 import { ChevronLeft, ChevronRight, X, ZoomIn, Leaf } from 'lucide-react';
 import { Container } from '@/components/ui/Container';
@@ -63,6 +63,23 @@ export function VehicleShowcase() {
   const next = useCallback(
     () => setOpenIndex((i) => (i === null ? i : (i + 1) % gallery.length)),
     [],
+  );
+
+  // Navigation tactile (swipe) entre les photos en plein écran.
+  const touchStartX = useRef<number | null>(null);
+  const onTouchStart = useCallback((e: ReactTouchEvent) => {
+    touchStartX.current = e.touches[0].clientX;
+  }, []);
+  const onTouchEnd = useCallback(
+    (e: ReactTouchEvent) => {
+      if (touchStartX.current === null) return;
+      const dx = e.changedTouches[0].clientX - touchStartX.current;
+      touchStartX.current = null;
+      if (Math.abs(dx) < 40) return; // simple tap, pas un balayage
+      if (dx < 0) next();
+      else prev();
+    },
+    [next, prev],
   );
 
   useEffect(() => {
@@ -159,7 +176,7 @@ export function VehicleShowcase() {
             type="button"
             onClick={close}
             aria-label="Fermer"
-            className="absolute right-4 top-4 inline-grid h-11 w-11 place-items-center rounded-full border border-white/20 text-cream transition-colors hover:bg-white/10"
+            className="absolute right-4 top-4 z-10 inline-grid h-11 w-11 place-items-center rounded-full border border-white/20 bg-ink-900/40 text-cream backdrop-blur-sm transition-colors hover:bg-white/10"
           >
             <X className="h-5 w-5" aria-hidden />
           </button>
@@ -171,7 +188,7 @@ export function VehicleShowcase() {
               prev();
             }}
             aria-label="Visuel précédent"
-            className="absolute left-4 inline-grid h-11 w-11 place-items-center rounded-full border border-white/20 text-cream transition-colors hover:bg-white/10"
+            className="absolute left-4 top-1/2 z-10 inline-grid h-11 w-11 -translate-y-1/2 place-items-center rounded-full border border-white/20 bg-ink-900/40 text-cream backdrop-blur-sm transition-colors hover:bg-white/10"
           >
             <ChevronLeft className="h-5 w-5" aria-hidden />
           </button>
@@ -182,7 +199,7 @@ export function VehicleShowcase() {
               next();
             }}
             aria-label="Visuel suivant"
-            className="absolute right-4 inline-grid h-11 w-11 place-items-center rounded-full border border-white/20 text-cream transition-colors hover:bg-white/10"
+            className="absolute right-4 top-1/2 z-10 inline-grid h-11 w-11 -translate-y-1/2 place-items-center rounded-full border border-white/20 bg-ink-900/40 text-cream backdrop-blur-sm transition-colors hover:bg-white/10"
           >
             <ChevronRight className="h-5 w-5" aria-hidden />
           </button>
@@ -190,6 +207,8 @@ export function VehicleShowcase() {
           <figure
             className="relative max-h-[85vh] w-full max-w-5xl"
             onClick={(e) => e.stopPropagation()}
+            onTouchStart={onTouchStart}
+            onTouchEnd={onTouchEnd}
           >
             <div className="relative aspect-[16/10] w-full overflow-hidden rounded-[var(--radius-lg)]">
               <Image src={current.src} alt={current.alt} fill sizes="100vw" className="object-contain" />
