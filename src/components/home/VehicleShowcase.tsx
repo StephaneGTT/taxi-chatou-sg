@@ -67,20 +67,36 @@ export function VehicleShowcase() {
 
   // Navigation tactile (swipe) entre les photos en plein écran.
   const touchStartX = useRef<number | null>(null);
+  // Mémorise qu'un balayage vient d'avoir lieu, pour que le clic synthétique
+  // généré par le geste ne déclenche pas la fermeture (clic sur le fond).
+  const justSwiped = useRef(false);
   const onTouchStart = useCallback((e: ReactTouchEvent) => {
-    touchStartX.current = e.touches[0].clientX;
+    const t = e.touches[0];
+    touchStartX.current = t ? t.clientX : null;
+    justSwiped.current = false;
   }, []);
   const onTouchEnd = useCallback(
     (e: ReactTouchEvent) => {
-      if (touchStartX.current === null) return;
-      const dx = e.changedTouches[0].clientX - touchStartX.current;
+      const start = touchStartX.current;
       touchStartX.current = null;
+      const t = e.changedTouches[0];
+      if (start === null || !t) return;
+      const dx = t.clientX - start;
       if (Math.abs(dx) < 40) return; // simple tap, pas un balayage
+      justSwiped.current = true;
       if (dx < 0) next();
       else prev();
     },
     [next, prev],
   );
+  // Fermeture au clic sur le fond, sauf juste après un balayage.
+  const onBackdropClick = useCallback(() => {
+    if (justSwiped.current) {
+      justSwiped.current = false;
+      return;
+    }
+    close();
+  }, [close]);
 
   useEffect(() => {
     if (openIndex === null) return;
@@ -170,7 +186,9 @@ export function VehicleShowcase() {
           role="dialog"
           aria-modal="true"
           aria-label="Visuel du véhicule en plein écran"
-          onClick={close}
+          onClick={onBackdropClick}
+          onTouchStart={onTouchStart}
+          onTouchEnd={onTouchEnd}
         >
           <button
             type="button"
@@ -207,8 +225,6 @@ export function VehicleShowcase() {
           <figure
             className="relative max-h-[85vh] w-full max-w-5xl"
             onClick={(e) => e.stopPropagation()}
-            onTouchStart={onTouchStart}
-            onTouchEnd={onTouchEnd}
           >
             <div className="relative aspect-[16/10] w-full overflow-hidden rounded-[var(--radius-lg)]">
               <Image src={current.src} alt={current.alt} fill sizes="100vw" className="object-contain" />
