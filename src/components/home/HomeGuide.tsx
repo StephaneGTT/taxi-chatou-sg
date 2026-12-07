@@ -98,9 +98,9 @@ export function HomeGuide() {
                 ))}
               </ol>
               <p className="mt-4 text-base leading-relaxed text-ink-800/75">
-                Vous recevez une confirmation avec les informations de votre course. Les réservations
-                se prennent au plus tôt 4 heures à l’avance : pensez à anticiper, surtout pour un
-                départ tôt le matin ou un horaire précis.
+                Vous recevez une confirmation avec les informations de votre course. Pensez à
+                réserver à l’avance pour garantir la disponibilité, surtout pour un départ tôt le
+                matin ou un horaire précis.
               </p>
             </article>
           </Reveal>
@@ -149,8 +149,7 @@ export function HomeGuide() {
                 que des suppléments éventuels (bagages, passager supplémentaire). À titre indicatif, et
                 comptez de l’ordre de 70 à 110 € pour Orly et de 80 à 130 € pour Roissy-CDG, selon
                 l’horaire et le trafic. Les tarifs sont majorés la nuit, le dimanche et les jours
-                fériés. Enfin, nous vous communiquons une estimation avant le
-                départ, et le taximètre affiche le montant exact en fin de course.
+                fériés. Enfin, nous vous communiquons une estimation avant le départ.
               </p>
               <blockquote className="mt-6 rounded-[var(--radius)] border-l-2 border-champagne bg-champagne/10 px-5 py-4 text-sm leading-relaxed text-ink-800/80">
                 <Info className="mb-1 mr-2 inline h-4 w-4 text-champagne-dark" aria-hidden />

@@ -24,8 +24,6 @@ const todayISO = () => {
   return now.toISOString().slice(0, 10);
 };
 
-/** Délai minimum entre la réservation et le départ (heures). */
-const LEAD_HOURS = 4;
 /** Pas des créneaux horaires proposés (minutes). */
 const SLOT_MINUTES = 30;
 
@@ -62,24 +60,6 @@ function ceilToSlot(d: Date): Date {
   else {
     x.setMinutes(0);
     x.setHours(x.getHours() + 1);
-  }
-  return x;
-}
-
-/** Heure de départ par défaut proposée lorsque le premier créneau réservable tombe en pleine nuit. */
-const DEFAULT_DAYTIME_HOUR = 8;
-/** Avant cette heure, on considère que le créneau est « nocturne » et peu pertinent par défaut. */
-const NIGHT_UNTIL_HOUR = 7;
-
-/**
- * Créneau proposé par défaut : le premier créneau réservable, mais jamais en pleine nuit.
- * Si ce créneau tombe entre 00:00 et 06:59, on propose plutôt 08:00 le même jour.
- * La contrainte des 4 h (min) reste inchangée : les créneaux antérieurs restent bloqués.
- */
-function defaultSlot(min: Date): Date {
-  const x = new Date(min);
-  if (x.getHours() < NIGHT_UNTIL_HOUR) {
-    x.setHours(DEFAULT_DAYTIME_HOUR, 0, 0, 0);
   }
   return x;
 }
@@ -123,19 +103,18 @@ export function BookingForm() {
   const [turnstileKey, setTurnstileKey] = useState(0);
   const [formError, setFormError] = useState('');
 
-  // Réservation possible au plus tôt 4 h à l'avance : on calcule le premier créneau
-  // réservable côté client (useEffect) pour éviter toute incohérence d'hydratation.
+  // Premier créneau réservable : le prochain créneau de 30 min (réservation immédiate
+  // possible). Calculé côté client (useEffect) pour éviter toute incohérence d'hydratation.
   const [minBookable, setMinBookable] = useState<Date | null>(null);
   const [date, setDate] = useState('');
   const [heure, setHeure] = useState('');
 
   useEffect(() => {
-    const mb = ceilToSlot(new Date(Date.now() + LEAD_HOURS * 60 * 60 * 1000));
+    const mb = ceilToSlot(new Date());
     setMinBookable(mb);
-    // Valeur pré-remplie : premier créneau réservable, mais jamais à minuit (cf. defaultSlot).
-    const def = defaultSlot(mb);
-    setDate(localDateISO(def));
-    setHeure(localTime(def));
+    // Valeur pré-remplie : le prochain créneau disponible.
+    setDate(localDateISO(mb));
+    setHeure(localTime(mb));
   }, []);
 
   const minDateISO = minBookable ? localDateISO(minBookable) : todayISO();
@@ -382,7 +361,7 @@ export function BookingForm() {
           </select>
         </Field>
         <p className="text-xs leading-relaxed text-ink-800/60 sm:col-span-2">
-          Réservation au plus tôt 4 h à l’avance : seuls les créneaux disponibles sont proposés.
+          Réservez à l’avance pour garantir la disponibilité de votre chauffeur.
         </p>
 
         {/* Bloc gare / aéroport : affiché dès qu'un aéroport ou une gare est sélectionné. */}

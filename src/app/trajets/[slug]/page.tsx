@@ -133,7 +133,7 @@ export default async function RoutePage({ params }: Params) {
                   />
                   <span className="absolute bottom-4 left-4 inline-flex items-center gap-2 rounded-full border border-white/15 bg-ink-900/70 px-3.5 py-1.5 text-xs font-medium text-cream backdrop-blur-sm">
                     <Car className="h-3.5 w-3.5 text-champagne" aria-hidden />
-                    Škoda Enyaq Coupé RS · 100 % électrique
+                    Véhicule 100 % électrique
                   </span>
                 </div>
                 <div

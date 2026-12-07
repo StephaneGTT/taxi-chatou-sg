@@ -17,10 +17,20 @@ export function BookingSection({
   city?: string;
   department?: string;
 }) {
-  const description =
-    city === 'Chatou'
-      ? 'Réserver un taxi à Chatou (78) ne prend que quelques minutes. Réservez à l’avance, de jour comme de nuit, 24h/24 et 7j/7. Sur réservation, nous venons vous chercher à l’adresse de votre choix, que ce soit votre domicile, votre bureau, un hôtel, une clinique, un aéroport (Roissy, Orly, Le Bourget, Beauvais) ou une gare parisienne (Montparnasse, Gare de Lyon, Gare du Nord, Gare de l’Est). Notre service couvre Chatou ainsi que les communes voisines de l’Ouest parisien.'
-      : `Réserver un taxi à ${city} (${department}) ne prend que quelques minutes. Réservez à l’avance : sur réservation, nous venons vous chercher à l’adresse de votre choix, que ce soit votre domicile, votre bureau, un hôtel, une clinique, un aéroport, une gare ou un lieu de rendez-vous. Notre service couvre ${city} et les communes voisines de l’Ouest parisien.`;
+  // Communes où le service dispose d'une autorisation de stationnement (taxi officiel).
+  // Ailleurs, la prise en charge se fait uniquement sur réservation préalable.
+  const authorizedCities = ['Chatou', 'Croissy-sur-Seine', 'Montesson'];
+  const isAuthorized = authorizedCities.includes(city);
+
+  let description: string;
+  if (city === 'Chatou') {
+    description =
+      'Réserver un taxi à Chatou (78) ne prend que quelques minutes. Réservez à l’avance, pour des courses de jour comme de nuit, 24h/24 et 7j/7. Sur réservation, nous venons vous chercher à l’adresse de votre choix, que ce soit votre domicile, votre bureau, un hôtel, une clinique, un aéroport (Roissy, Orly, Le Bourget, Beauvais) ou une gare parisienne (Montparnasse, Gare de Lyon, Gare du Nord, Gare de l’Est). Notre service dispose d’une autorisation de stationnement sur les communes de Chatou, Croissy-sur-Seine et Montesson. La prise en charge sur d’autres communes de l’Ouest parisien est possible sur réservation préalable.';
+  } else if (isAuthorized) {
+    description = `Réserver un taxi à ${city} (${department}) ne prend que quelques minutes. Réservez à l’avance, pour des courses de jour comme de nuit, 24h/24 et 7j/7. Notre service dispose d’une autorisation de stationnement sur les communes de Chatou, Croissy-sur-Seine et Montesson : à ${city}, nous venons vous chercher à l’adresse de votre choix, que ce soit votre domicile, votre bureau, un hôtel, une clinique, un aéroport (Roissy, Orly, Le Bourget, Beauvais) ou une gare parisienne (Montparnasse, Gare de Lyon, Gare du Nord, Gare de l’Est).`;
+  } else {
+    description = `Réserver un taxi pour un trajet au départ de ${city} (${department}) ne prend que quelques minutes. Taxi basé à Chatou, notre service dispose d’une autorisation de stationnement sur les communes de Chatou, Croissy-sur-Seine et Montesson. La prise en charge à ${city} est possible sur réservation préalable : nous venons vous chercher à l’adresse de votre choix, que ce soit votre domicile, votre bureau, un hôtel, une clinique, un aéroport ou une gare. Réservez à l’avance pour garantir la disponibilité.`;
+  }
 
   return (
     <section className="bg-sand py-20 sm:py-24">
@@ -34,9 +44,10 @@ export function BookingSection({
               stacked
             />
             <p className="mt-5 max-w-prose text-base leading-relaxed text-ink-800/70">
-              Vous recevez une estimation du prix dès la réservation : les tarifs sont réglementés
-              dans les Yvelines et le taximètre affiche le montant exact. Une confirmation vous est
-              ensuite envoyée par e-mail avant le départ.
+              Pour connaître le tarif estimé d’un trajet ou obtenir un devis, contactez-nous : nous
+              vous communiquons une fourchette indicative. Pensez à réserver à l’avance pour garantir
+              la disponibilité de votre chauffeur. Une confirmation vous est ensuite envoyée par
+              e-mail avant le départ.
             </p>
             <ul className="mt-8 grid grid-cols-2 gap-4">
               {types.map(({ icon: TypeIcon, label }) => (

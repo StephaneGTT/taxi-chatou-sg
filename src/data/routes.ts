@@ -162,7 +162,7 @@ export const routes: TaxiRoute[] = [
     durationMin: [45, 80],
     priceRange: [50, 70],
     heroImage: '/images/vehicule/taxi-chatou-skoda-enyaq-avant-parc.webp',
-    heroImageAlt: 'Taxi à Chatou prêt pour un transfert vers la Gare Saint-Lazare — Škoda Enyaq Coupé RS',
+    heroImageAlt: 'Taxi à Chatou prêt pour un transfert vers la Gare Saint-Lazare — véhicule 100 % électrique',
     intro: [
       'Saint-Lazare est la gare parisienne la plus naturelle depuis l’Ouest francilien, porte d’entrée vers la Normandie et de nombreuses lignes Transilien.',
       'Un taxi au départ de Chatou vous y dépose en porte-à-porte, une solution directe et confortable avec des bagages, en complément ou en alternative au RER A.',
@@ -189,7 +189,7 @@ export const routes: TaxiRoute[] = [
     durationMin: [45, 90],
     priceRange: [60, 80],
     heroImage: '/images/vehicule/taxi-chatou-skoda-enyaq-arriere-rue.webp',
-    heroImageAlt: 'Taxi à Chatou prêt pour un transfert vers la Gare de Lyon — Škoda Enyaq Coupé RS',
+    heroImageAlt: 'Taxi à Chatou prêt pour un transfert vers la Gare de Lyon — véhicule 100 % électrique',
     intro: [
       'La Gare de Lyon, grand hub des TGV vers le Sud-Est et la Méditerranée, se situe à l’est de Paris : depuis Chatou, le trajet traverse l’agglomération et dépend fortement du trafic.',
       'Nous anticipons ce temps de traversée pour vous déposer à l’heure, hall des départs, prêt à embarquer.',
@@ -216,7 +216,7 @@ export const routes: TaxiRoute[] = [
     durationMin: [45, 90],
     priceRange: [60, 80],
     heroImage: '/images/vehicule/taxi-chatou-skoda-enyaq-avant.webp',
-    heroImageAlt: 'Taxi à Chatou prêt pour un transfert vers la Gare du Nord — Škoda Enyaq Coupé RS',
+    heroImageAlt: 'Taxi à Chatou prêt pour un transfert vers la Gare du Nord — véhicule 100 % électrique',
     intro: [
       'La Gare du Nord, première gare d’Europe par le trafic, dessert le nord de la France, Londres (Eurostar) et Bruxelles : depuis Chatou, le trajet traverse Paris et dépend fortement de la circulation.',
       'Nous anticipons ce temps de traversée pour vous déposer à l’heure, au plus près de l’entrée, prêt à embarquer avec vos bagages.',
@@ -243,7 +243,7 @@ export const routes: TaxiRoute[] = [
     durationMin: [45, 90],
     priceRange: [60, 80],
     heroImage: '/images/vehicule/taxi-chatou-skoda-enyaq-arriere.webp',
-    heroImageAlt: 'Taxi à Chatou prêt pour un transfert vers la Gare de l’Est — Škoda Enyaq Coupé RS',
+    heroImageAlt: 'Taxi à Chatou prêt pour un transfert vers la Gare de l’Est — véhicule 100 % électrique',
     intro: [
       'La Gare de l’Est dessert le Grand Est, l’Allemagne et le Luxembourg (TGV et TER) : voisine de la Gare du Nord, elle se situe à l’est de Paris, à bonne distance de Chatou.',
       'Le trajet traverse l’agglomération : nous anticipons le trafic pour vous déposer hall des départs, à l’heure convenue, bagages compris.',
@@ -270,7 +270,7 @@ export const routes: TaxiRoute[] = [
     durationMin: [35, 60],
     priceRange: [50, 70],
     heroImage: '/images/vehicule/taxi-chatou-skoda-enyaq-profil.webp',
-    heroImageAlt: 'Taxi à Chatou prêt pour un transfert vers la Gare Montparnasse — Škoda Enyaq Coupé RS',
+    heroImageAlt: 'Taxi à Chatou prêt pour un transfert vers la Gare Montparnasse — véhicule 100 % électrique',
     intro: [
       'Montparnasse est la grande gare des TGV vers l’Ouest et le Sud-Ouest (Bretagne, Pays de la Loire, Nouvelle-Aquitaine) : située sur la rive gauche, elle est accessible depuis Chatou en traversant le sud-ouest parisien.',
       'Nous calons votre prise en charge sur l’horaire de votre train, pour un dépôt au plus près du hall des départs, avec vos bagages.',

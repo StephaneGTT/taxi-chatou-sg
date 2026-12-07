@@ -30,12 +30,12 @@ export const homeFaq: FaqItem[] = [
   {
     question: 'Est-il préférable de réserver un taxi à l’avance ?',
     answer:
-      'Oui. Nos trajets se réservent uniquement à l’avance, au plus tôt 4 heures avant le départ. En anticipant, vous avez un chauffeur à l’heure convenue, bagages compris, surtout pour une gare, un aéroport ou un rendez-vous à heure fixe. Pour un départ tôt le matin ou tard le soir, réservez la veille.',
+      'Oui. En réservant à l’avance, vous vous assurez d’un chauffeur à l’heure convenue, bagages compris, surtout pour une gare, un aéroport ou un rendez-vous à heure fixe. Pour un départ tôt le matin ou tard le soir, réservez la veille afin de garantir la disponibilité.',
   },
   {
     question: 'Combien de temps à l’avance faut-il réserver ?',
     answer:
-      'Les réservations se prennent au plus tôt 4 heures avant le départ : si vous réservez à midi, le premier créneau disponible est 16 h. Pour une gare, un aéroport ou un départ très tôt le matin, réservez la veille afin de garantir la disponibilité.',
+      'Il n’y a pas de délai minimum : vous pouvez réserver pour un départ rapproché comme à l’avance. Nous vous conseillons toutefois d’anticiper pour garantir la disponibilité, et de réserver la veille pour une gare, un aéroport ou un départ très tôt le matin.',
   },
   {
     question: 'Proposez-vous un taxi 24h/24, y compris la nuit ?',

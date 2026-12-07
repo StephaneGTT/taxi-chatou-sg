@@ -74,14 +74,15 @@ export function DestinationsSection() {
         <div className="mt-16">
           <div className="lg:grid lg:grid-cols-2 lg:items-end lg:gap-x-12">
             <h3 className="max-w-xl font-serif text-xl text-ink-900">
-              Taxi à Chatou et dans les communes voisines
+              Taxi à Chatou, Croissy-sur-Seine et Montesson
             </h3>
             <p className="mt-3 max-w-prose text-sm leading-relaxed text-ink-800/70 lg:mt-0">
-              Nous intervenons à Chatou, mais aussi dans les communes proches : Croissy-sur-Seine,
-              Le Vésinet, Montesson, Rueil-Malmaison, Carrières-sur-Seine, Houilles, Nanterre ou
-              Le Pecq. Par ailleurs,
-              nous assurons les départs vers les gares, les aéroports et Paris. Votre commune
-              n’apparaît pas dans la liste ? Contactez-nous pour confirmation.
+              Notre service dispose d’une autorisation de stationnement sur les communes de Chatou,
+              Croissy-sur-Seine et Montesson. Sur réservation préalable, nous assurons aussi la prise
+              en charge dans les communes voisines de l’Ouest parisien — Le Vésinet, Rueil-Malmaison,
+              Carrières-sur-Seine, Houilles, Nanterre ou Le Pecq — ainsi que les départs vers les
+              gares, les aéroports et Paris. Votre commune n’apparaît pas dans la liste ?
+              Contactez-nous pour confirmation.
             </p>
           </div>
           <div className="mt-8 grid gap-3 sm:grid-cols-2 lg:grid-cols-3">

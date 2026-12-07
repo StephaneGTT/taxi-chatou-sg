@@ -18,7 +18,7 @@ export function PricingSection({ city = 'Chatou' }: { city?: string }) {
         <SectionHeading
           eyebrow="Tarifs"
           title={`Tarif taxi à ${city} en ${pricingYear}`}
-          description="Nous appliquons les tarifs réglementés des taxis des Yvelines. Le prix combine une prise en charge, un tarif kilométrique (A, B, C ou D selon le jour, l’heure et le retour en charge ou à vide) et, parfois, un tarif d’attente. Le minimum de course est de 8 €. Au final, le taximètre affiche le montant exact."
+          description="Nous appliquons les tarifs réglementés des taxis des Yvelines. Le prix combine une prise en charge, un tarif kilométrique (A, B, C ou D selon le jour, l’heure et le retour en charge ou à vide) et, parfois, un tarif d’attente. Le minimum de course est de 8 €."
         />
 
         {/* Chiffres clés */}
@@ -107,7 +107,7 @@ export function PricingSection({ city = 'Chatou' }: { city?: string }) {
                 <h3 className="mt-4 font-serif text-lg text-ink-900">Obtenir une estimation</h3>
                 <p className="mt-2 text-sm leading-relaxed text-ink-800/70">
                   Indiquez votre adresse, votre destination et votre horaire. Nous vous communiquons
-                  alors une fourchette indicative. Le taximètre fixe toutefois le prix définitif.
+                  alors une fourchette indicative pour votre trajet.
                 </p>
                 <Button href="#reservation" size="sm" className="mt-5">
                   Demander une estimation

@@ -69,7 +69,7 @@ export default async function ZonePage({ params }: Params) {
   // avec un texte alt propre à la zone.
   const zoneIndex = Math.max(0, locations.findIndex((l) => l.slug === location.slug));
   const heroImage = ZONE_HERO_PHOTOS[zoneIndex % ZONE_HERO_PHOTOS.length] ?? ZONE_HERO_PHOTOS[0]!;
-  const heroImageAlt = `${location.title} : Škoda Enyaq Coupé RS 100 % électrique`;
+  const heroImageAlt = `${location.title} : véhicule 100 % électrique`;
 
   return (
     <>

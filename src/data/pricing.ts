@@ -47,4 +47,4 @@ export const pricingComposition = [
 
 /** Mention de source affichée sous le tableau. */
 export const pricingSource =
-  'Tarifs réglementés des taxis des Yvelines (arrêté préfectoral), dans la limite des plafonds nationaux 2026. Le prix exact de votre course est celui affiché au taximètre en fin de trajet.';
+  'Tarifs réglementés des taxis des Yvelines (arrêté préfectoral), dans la limite des plafonds nationaux 2026.';

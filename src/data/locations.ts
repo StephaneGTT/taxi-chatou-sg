@@ -61,7 +61,7 @@ export const locations: Location[] = [
     metaDescription:
       'Taxi au Vésinet 24h/24 et 7j/7 : gares RER A, Orly, Roissy CDG, transferts gares. Réservez en ligne ou par téléphone, tarif annoncé avant le départ.',
     postalCode: '78110',
-    tagline: 'Votre taxi de proximité au Vésinet',
+    tagline: 'Taxi au Vésinet sur réservation, au départ de Chatou',
     heroLede:
       'Dans la ville-parc du Vésinet, des abords des lacs aux gares du RER A, nous organisons vos transferts aéroports, vos liaisons vers les gares parisiennes et vos déplacements professionnels. Un service soigné et ponctuel, de porte à porte, 24h/24 et 7j/7, sur réservation.',
     context: [
@@ -153,7 +153,7 @@ export const locations: Location[] = [
     metaDescription:
       'Taxi à Rueil-Malmaison 24h/24 et 7j/7 : RER A, La Défense, aéroports Orly et Roissy, transferts gares. Réservez en ligne ou par téléphone.',
     postalCode: '92500',
-    tagline: 'Votre taxi de proximité à Rueil-Malmaison',
+    tagline: 'Taxi à Rueil-Malmaison sur réservation, au départ de Chatou',
     heroLede:
       'Aux portes de La Défense, Rueil-Malmaison mêle pôles d’affaires, quartiers résidentiels et sites comme le château de Malmaison. Nous y assurons vos déplacements professionnels, vos transferts aéroports et vos liaisons vers les gares, de porte à porte, 24h/24 et 7j/7, sur réservation.',
     context: [
@@ -199,7 +199,7 @@ export const locations: Location[] = [
     metaDescription:
       'Taxi à Carrières-sur-Seine 24h/24 et 7j/7 : gare, aéroports Orly et Roissy, transferts gares. Réservez en ligne ou par téléphone.',
     postalCode: '78420',
-    tagline: 'Votre taxi de proximité à Carrières-sur-Seine',
+    tagline: 'Taxi à Carrières-sur-Seine sur réservation, au départ de Chatou',
     heroLede:
       'Nichée dans la boucle de la Seine, Carrières-sur-Seine n’a pas de gare sur son territoire : notre taxi relie directement vos coteaux et vos quais au RER A de Chatou–Croissy, aux aéroports et aux gares parisiennes, sans correspondance, 24h/24 et 7j/7, sur réservation.',
     context: [
@@ -233,7 +233,7 @@ export const locations: Location[] = [
       {
         question: 'Combien de temps à l’avance réserver à Carrières-sur-Seine ?',
         answer:
-          'Nos trajets se réservent au plus tôt 4 heures à l’avance : indiquez votre adresse, votre destination et l’heure souhaitée, et nous confirmons la prise en charge. Pour un horaire précis (train, vol ou rendez-vous), anticipez davantage.',
+          'Indiquez votre adresse, votre destination et l’heure souhaitée, et nous confirmons la prise en charge. Pensez à réserver à l’avance pour garantir la disponibilité — davantage encore pour un horaire précis (train, vol ou rendez-vous).',
       },
       {
         question: 'Assurez-vous les départs aéroport de nuit depuis Carrières-sur-Seine ?',
@@ -251,7 +251,7 @@ export const locations: Location[] = [
     metaDescription:
       'Taxi à Houilles 24h/24 et 7j/7 : gare Houilles–Carrières, aéroports, transferts gares. Réservez en ligne ou par téléphone.',
     postalCode: '78800',
-    tagline: 'Votre taxi de proximité à Houilles',
+    tagline: 'Taxi à Houilles sur réservation, au départ de Chatou',
     heroLede:
       'À Houilles, en complément de la gare Houilles–Carrières (Transilien J et L), le taxi vous emmène de porte à porte vers les aéroports et les gares parisiennes. Utile avec des bagages, en soirée ou pour un départ matinal, notre service fonctionne 24h/24 et 7j/7, sur réservation.',
     context: [
@@ -303,7 +303,7 @@ export const locations: Location[] = [
     metaDescription:
       'Taxi au Pecq (78) 24h/24 et 7j/7 : gare RER A Le Vésinet–Le Pecq, aéroports Orly et Roissy, transferts gares. Réservez en ligne ou par téléphone.',
     postalCode: '78230',
-    tagline: 'Votre taxi de proximité au Pecq',
+    tagline: 'Taxi au Pecq sur réservation, au départ de Chatou',
     heroLede:
       'Au pied de Saint-Germain-en-Laye, le long des bords de Seine, Le Pecq partage la gare RER A Le Vésinet–Le Pecq. Nous complétons le train par une liaison directe vers les aéroports, les gares parisiennes et vos rendez-vous, de porte à porte, 24h/24 et 7j/7, sur réservation.',
     context: [
@@ -350,7 +350,7 @@ export const locations: Location[] = [
     metaDescription:
       'Taxi à Nanterre (92) 24h/24 et 7j/7 : La Défense, RER A, aéroports Orly et Roissy, transferts gares. Réservez en ligne ou par téléphone.',
     postalCode: '92000',
-    tagline: 'Votre taxi de proximité à Nanterre',
+    tagline: 'Taxi à Nanterre sur réservation, au départ de Chatou',
     heroLede:
       'Préfecture des Hauts-de-Seine aux portes de La Défense, Nanterre conjugue quartier d’affaires, université et zones résidentielles. Nous y assurons vos déplacements professionnels, vos transferts aéroports et vos liaisons vers les gares, de porte à porte, 24h/24 et 7j/7, sur réservation.',
     context: [
@@ -398,9 +398,9 @@ export const locations: Location[] = [
     tagline: 'Un service de proximité dans tout l’Ouest parisien',
     bookingCity: 'Chatou',
     heroLede:
-      'Basés à Chatou, nous rayonnons sur Croissy-sur-Seine, Le Vésinet, Montesson, Rueil-Malmaison et les communes voisines vers Paris, La Défense et les aéroports franciliens, 24h/24 et 7j/7, sur réservation.',
+      'Basés à Chatou (autorisation de stationnement à Chatou, Croissy-sur-Seine et Montesson), nous assurons sur réservation préalable vos trajets dans tout l’Ouest parisien vers Paris, La Défense et les aéroports franciliens, 24h/24 et 7j/7.',
     context: [
-      'Basés à Chatou, nous assurons un service de taxi de proximité dans tout l’Ouest parisien : Croissy-sur-Seine, Le Vésinet, Montesson, Rueil-Malmaison, Carrières-sur-Seine, Houilles, Nanterre, Le Pecq et les communes voisines.',
+      'Basés à Chatou, nous disposons d’une autorisation de stationnement sur les communes de Chatou, Croissy-sur-Seine et Montesson. Sur réservation préalable, nous assurons aussi la prise en charge dans les communes voisines de l’Ouest parisien : Le Vésinet, Rueil-Malmaison, Carrières-sur-Seine, Houilles, Nanterre, Le Pecq et alentour.',
       'Cette page régionale regroupe nos zones desservies. Retrouvez plus bas la liste des communes où nous assurons une prise en charge de porte à porte, ainsi que nos liaisons vers Paris, La Défense et les aéroports.',
     ],
     needs: [

@@ -13,7 +13,7 @@ export const services: Service[] = [
       'Roissy-Charles-de-Gaulle, Orly, Le Bourget et Beauvais. Possibilité de convenir d’un forfait fixé à l’avance, aussi bien pour l’aller que pour le retour.',
     icon: 'Plane',
     image: '/images/vehicule/taxi-chatou-skoda-enyaq-arriere.webp',
-    imageAlt: 'Taxi Škoda Enyaq Coupé RS électrique à Chatou, prêt pour un transfert aéroport',
+    imageAlt: 'Taxi 100 % électrique à Chatou, prêt pour un transfert aéroport',
     intro: [
       'Le transfert vers l’aéroport est un moment sensible : il conditionne la sérénité de tout un voyage. Nous organisons votre prise en charge à l’avance, avec une adresse de départ précise et une heure calculée en tenant compte du trajet et des marges d’enregistrement habituelles.',
       'Au retour, le principe est le même : vous indiquez votre vol, nous convenons ensemble du point de rendez-vous, et vous retrouvez un véhicule confortable sans attente inutile à la sortie de l’avion.',
@@ -77,7 +77,7 @@ export const services: Service[] = [
       'Rendez-vous, gares et déplacements d’affaires. Un service discret et soigné pour vos trajets professionnels.',
     icon: 'Briefcase',
     image: '/images/vehicule/taxi-chatou-skoda-enyaq-profil.webp',
-    imageAlt: 'Taxi professionnel à Chatou : Škoda Enyaq Coupé RS électrique noir, vue de profil',
+    imageAlt: 'Taxi professionnel à Chatou : véhicule électrique noir, vue de profil',
     intro: [
       'Pour vos rendez-vous et déplacements d’affaires, la régularité et la discrétion comptent autant que le confort. Nous proposons un transport pensé pour les professionnels : un cadre calme pour préparer une réunion, passer un appel ou simplement souffler entre deux étapes.',
       'Les trajets récurrents peuvent être organisés à l’avance afin de fluidifier votre agenda, depuis Chatou et les communes voisines vers Paris, La Défense et les principales gares.',
@@ -135,7 +135,7 @@ export const services: Service[] = [
       'Soirées, shopping, restaurants et événements. Un trajet privé pour profiter pleinement du moment.',
     icon: 'Sparkles',
     image: '/images/vehicule/taxi-chatou-skoda-enyaq-places-arriere.webp',
-    imageAlt: 'Trajet privé à Chatou : places arrière spacieuses du taxi Škoda Enyaq Coupé RS',
+    imageAlt: 'Trajet privé à Chatou : places arrière spacieuses du taxi 100 % électrique',
     intro: [
       'Certaines occasions méritent un transport à la hauteur du moment. Pour une soirée, un dîner, une sortie culturelle ou un événement familial, nous assurons un trajet privé qui vous permet de profiter pleinement, sans vous soucier du stationnement ni du retour.',
       'Vous choisissez vos horaires, nous nous occupons du reste, dans un véhicule confortable et un service attentionné.',
@@ -193,7 +193,7 @@ export const services: Service[] = [
       'À l’heure, à la demi-journée ou sur plusieurs rendez-vous. Un véhicule et un chauffeur dédiés à votre programme.',
     icon: 'Clock',
     image: '/images/vehicule/taxi-chatou-skoda-enyaq-avant-parc.webp',
-    imageAlt: 'Taxi Škoda Enyaq Coupé RS électrique à Chatou, à disposition pour votre programme',
+    imageAlt: 'Taxi 100 % électrique à Chatou, à disposition pour votre programme',
     intro: [
       'Lorsque votre journée comporte plusieurs étapes, la mise à disposition est la solution la plus souple. Un véhicule et un chauffeur restent dédiés à votre programme : rendez-vous successifs, visites, événement sur une journée ou déplacement comportant des temps d’attente.',
       'Vous définissez les grandes lignes de votre journée, nous adaptons le déroulé au fil de vos besoins.',
@@ -251,7 +251,7 @@ export const services: Service[] = [
       'Toutes les gares parisiennes, de porte à porte avec vos bagages. Prise en charge calée sur l’horaire de votre train.',
     icon: 'TrainFront',
     image: '/images/vehicule/taxi-chatou-skoda-enyaq-exterieur.webp',
-    imageAlt: 'Taxi à Chatou pour vos transferts gares : Škoda Enyaq Coupé RS noire électrique',
+    imageAlt: 'Taxi à Chatou pour vos transferts gares : véhicule noir 100 % électrique',
     intro: [
       'Rejoindre une gare parisienne avec des bagages, tôt le matin ou pour un train à heure fixe se prépare. Au départ de Chatou, nous vous déposons en porte-à-porte à la gare de votre choix, sans correspondance ni attente sur le quai.',
       'Vous nous communiquez l’heure de votre train : nous calons la prise en charge avec la marge nécessaire pour la traversée de Paris et le dépôt au plus près de l’entrée.',
