@@ -25,9 +25,9 @@ const todayISO = () => {
 };
 
 /** Pas des créneaux horaires proposés (minutes). */
-const SLOT_MINUTES = 30;
+const SLOT_MINUTES = 15;
 
-/** Créneaux de 00:00 à 23:30, par pas de 30 min. */
+/** Créneaux de 00:00 à 23:45, par pas de 15 min. */
 const TIME_SLOTS: string[] = (() => {
   const slots: string[] = [];
   for (let h = 0; h < 24; h += 1) {
@@ -50,17 +50,14 @@ function localTime(d: Date): string {
   return `${String(d.getHours()).padStart(2, '0')}:${String(d.getMinutes()).padStart(2, '0')}`;
 }
 
-/** Arrondit une date au créneau de 30 min supérieur. */
+/** Arrondit une date au créneau supérieur (multiple de SLOT_MINUTES). */
 function ceilToSlot(d: Date): Date {
   const x = new Date(d);
   x.setSeconds(0, 0);
   const m = x.getMinutes();
-  if (m === 0 || m === SLOT_MINUTES) return x;
-  if (m < SLOT_MINUTES) x.setMinutes(SLOT_MINUTES);
-  else {
-    x.setMinutes(0);
-    x.setHours(x.getHours() + 1);
-  }
+  const rounded = Math.ceil(m / SLOT_MINUTES) * SLOT_MINUTES;
+  // setMinutes gère le débordement ≥ 60 en passant à l'heure suivante.
+  if (rounded !== m) x.setMinutes(rounded);
   return x;
 }
 
@@ -103,7 +100,7 @@ export function BookingForm() {
   const [turnstileKey, setTurnstileKey] = useState(0);
   const [formError, setFormError] = useState('');
 
-  // Premier créneau réservable : le prochain créneau de 30 min (réservation immédiate
+  // Premier créneau réservable : le prochain créneau de 15 min (réservation immédiate
   // possible). Calculé côté client (useEffect) pour éviter toute incohérence d'hydratation.
   const [minBookable, setMinBookable] = useState<Date | null>(null);
   const [date, setDate] = useState('');

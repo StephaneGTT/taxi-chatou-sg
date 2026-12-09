@@ -17,7 +17,7 @@ const pillars = [
   {
     icon: Clock,
     title: 'Disponible 24h/24',
-    description: 'Réservez à l’avance, 24h/24 et 7j/7 : votre chauffeur vous attend à l’heure convenue, bagages compris.',
+    description: 'Réservez à l’avance, 24h/24 et 7j/7 : votre chauffeur vous attend à l’heure convenue.',
   },
   {
     icon: MapPin,

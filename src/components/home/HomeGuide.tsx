@@ -266,11 +266,10 @@ export function HomeGuide() {
                 Quel est le prix d’un taxi pour 20 km ?
               </H3>
               <p className="mt-3 text-base leading-relaxed text-ink-800/75">
-                À titre d’ordre de grandeur, une course de 20 km revient de l’ordre de 43 € à 63 €,
-                prise en charge de 3,00 € comprise : la fourchette basse correspond à une course de
-                jour (environ 2 €/km, retour à vide), la fourchette haute à la nuit, au dimanche et
-                aux jours fériés (environ 3 €/km). Le taximètre fait foi. Vous retrouvez le détail
-                dans notre{' '}
+                Comptez de l’ordre de 43 € à 63 € pour 20 km, prise en charge de 3,00 € comprise. La
+                fourchette basse correspond à une course de jour (environ 2 €/km, retour à vide), la
+                fourchette haute à la nuit, au dimanche et aux jours fériés (environ 3 €/km). Le
+                taximètre fait foi. Vous retrouvez le détail dans notre{' '}
                 <a href="#tarifs" className="font-medium text-champagne-dark underline underline-offset-2 hover:text-ink-900">grille tarifaire</a>.
               </p>
 
