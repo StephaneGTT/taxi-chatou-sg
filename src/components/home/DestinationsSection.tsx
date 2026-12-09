@@ -77,7 +77,7 @@ export function DestinationsSection() {
               Taxi à Chatou, Croissy-sur-Seine et Montesson
             </h3>
             <p className="mt-3 max-w-prose text-sm leading-relaxed text-ink-800/70 lg:mt-0">
-              Notre service dispose d’une autorisation de stationnement sur les communes de Chatou,
+              Notre service bénéficie d’une autorisation de stationnement dans les communes de Chatou,
               Croissy-sur-Seine et Montesson. Sur réservation préalable, nous assurons aussi la prise
               en charge dans les communes voisines de l’Ouest parisien — Le Vésinet, Rueil-Malmaison,
               Carrières-sur-Seine, Houilles, Nanterre ou Le Pecq — ainsi que les départs vers les

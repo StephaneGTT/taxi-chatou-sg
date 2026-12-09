@@ -400,7 +400,7 @@ export const locations: Location[] = [
     heroLede:
       'Basés à Chatou (autorisation de stationnement à Chatou, Croissy-sur-Seine et Montesson), nous assurons sur réservation préalable vos trajets dans tout l’Ouest parisien vers Paris, La Défense et les aéroports franciliens, 24h/24 et 7j/7.',
     context: [
-      'Basés à Chatou, nous disposons d’une autorisation de stationnement sur les communes de Chatou, Croissy-sur-Seine et Montesson. Sur réservation préalable, nous assurons aussi la prise en charge dans les communes voisines de l’Ouest parisien : Le Vésinet, Rueil-Malmaison, Carrières-sur-Seine, Houilles, Nanterre, Le Pecq et alentour.',
+      'Basés à Chatou, nous bénéficions d’une autorisation de stationnement dans les communes de Chatou, Croissy-sur-Seine et Montesson. Sur réservation préalable, nous assurons aussi la prise en charge dans les communes voisines de l’Ouest parisien : Le Vésinet, Rueil-Malmaison, Carrières-sur-Seine, Houilles, Nanterre, Le Pecq et alentour.',
       'Cette page régionale regroupe nos zones desservies. Retrouvez plus bas la liste des communes où nous assurons une prise en charge de porte à porte, ainsi que nos liaisons vers Paris, La Défense et les aéroports.',
     ],
     needs: [
