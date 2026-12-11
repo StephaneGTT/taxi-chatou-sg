@@ -29,8 +29,10 @@ export async function generateMetadata({ params }: Params): Promise<Metadata> {
   if (!route) return {};
   return buildMetadata({
     title: `Taxi Chatou – ${route.shortName} : prix et réservation`,
-    description: `Taxi de Chatou vers ${route.destination} : distance, durée, prix estimé et réservation 24h/24 et 7j/7.${route.forfait ? ' Forfait à prix fixe possible.' : ''}`,
+    description: `Taxi de Chatou vers ${route.destination} : distance, durée, prix estimé et réservation 24h/24 et 7j/7.${route.forfait ? ' Forfait à prix fixe possible.' : ' Prise en charge de porte à porte.'}`,
     path: `/trajets/${route.slug}`,
+    // Titre utilisé tel quel (sans suffixe de marque) : le gabarit dépasserait 60 car. sinon.
+    absoluteTitle: true,
   });
 }
 

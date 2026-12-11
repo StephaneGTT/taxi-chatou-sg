@@ -7,7 +7,7 @@ import { siteConfig } from '@/config/site';
 export const metadata: Metadata = {
   ...buildMetadata({
     title: 'Politique de cookies',
-    description: `Politique de cookies de ${siteConfig.name} : cookies utilisés, Google Maps, consentement et gestion de vos choix.`,
+    description: `Politique de cookies de ${siteConfig.name} : cookies utilisés, intégration Google Maps, dépôt soumis à consentement et gestion de vos choix à tout moment.`,
     path: '/politique-cookies',
   }),
 };

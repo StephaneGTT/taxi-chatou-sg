@@ -12,7 +12,7 @@ import { getAllPosts } from '@/lib/blog';
 export const metadata: Metadata = buildMetadata({
   title: 'Plan du site',
   description:
-    'Toutes les pages de Taxi Stéphane Géatti : services, zones desservies, articles du blog et informations pratiques.',
+    'Toutes les pages du site Taxi Stéphane Géatti : nos services, les zones desservies, les trajets au départ de Chatou, le blog et les informations pratiques.',
   path: '/plan-du-site',
 });
 
